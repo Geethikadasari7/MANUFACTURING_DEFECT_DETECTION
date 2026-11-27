@@ -1,0 +1,6 @@
+Experiment,Configuration,Macro F1,Micro F1,Macro Recall,Hamming Loss,Inference (ms/sample),Train Time (s)
+E1,E1: Base DistilBERT,0.3963,0.774,0.3683,0.0507,25.42,511.2
+E2,E2: DistilBERT + Class Weighting,0.6531,0.7907,0.7081,0.0583,25.036,494.6
+E3,E3: DistilBERT + Domain Augmentation,0.6223,0.7984,0.6329,0.0534,24.978,612.7
+E4,E4: DistilBERT + Multi-Task Learning,0.4238,0.6422,0.4434,0.0895,25.157,487.9
+E5,E5: Complete MANUFACTURING_DEFECT_DETECTION,0.6659,0.7846,0.7236,0.0604,24.952,609.0

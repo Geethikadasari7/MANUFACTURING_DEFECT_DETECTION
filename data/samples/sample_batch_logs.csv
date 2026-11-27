@@ -1,0 +1,5 @@
+record_id,stage,machine,inspection_notes
+R-101,Receiving QC,Lab Bench-01,"Raw polypropylene resin contains excessive moisture and foreign particles, making it unsuitable for molding."
+R-102,Machining,CNC Lathe-04,"Shaft outer diameter is within specification; zero surface cracks or burrs detected."
+R-103,Thermal Cure,Curing Oven-02,"Heating temperature spiked to 280°C, exceeding the specified upper limit of 220°C."
+R-104,Final Audit,QA Station-03,"Lot failed tensile pull test and was placed on NCR hold due to incomplete material certification."

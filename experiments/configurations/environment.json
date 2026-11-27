@@ -1,0 +1,21 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu_count": 16,
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "transformers": "5.24.1",
+  "scikit_learn": "1.9.1",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "plotly": "7.2.0",
+  "streamlit": "1.67.0",
+  "pymupdf": "2.2",
+  "python_docx": "1.2.0",
+  "pytesseract": "binary_not_in_path",
+  "pytest": "9.2.0",
+  "scipy": "1.17.1",
+  "joblib": "1.6.0",
+  "nltk": "3.10.4"
+}

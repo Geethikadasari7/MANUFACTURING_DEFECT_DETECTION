@@ -1,0 +1,15 @@
+{
+  "defect_categories": [
+    "Surface Defects",
+    "Dimensional Defects",
+    "Material Defects",
+    "Machine and Equipment Failures",
+    "Process Defects",
+    "Quality and Compliance Deviations"
+  ],
+  "severity_labels": [
+    "Low",
+    "Medium",
+    "High"
+  ]
+}

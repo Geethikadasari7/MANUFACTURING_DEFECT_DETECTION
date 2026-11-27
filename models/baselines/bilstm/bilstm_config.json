@@ -1,0 +1,29 @@
+{
+  "embed_dim": 128,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "dropout": 0.35,
+  "max_seq_length": 128,
+  "learning_rate": 0.0015,
+  "batch_size": 32,
+  "epochs_configured": 18,
+  "epochs_ran": 17,
+  "seed": 42,
+  "device": "cpu",
+  "thresholds": [
+    0.55,
+    0.625,
+    0.55,
+    0.475,
+    0.55,
+    0.575
+  ],
+  "categories": [
+    "Surface Defects",
+    "Dimensional Defects",
+    "Material Defects",
+    "Machine and Equipment Failures",
+    "Process Defects",
+    "Quality and Compliance Deviations"
+  ]
+}

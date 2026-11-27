@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large checkpoints / caches (document regeneration in README & models/README.md)
+models/**/pytorch_model.bin
+models/**/model.safetensors
+models/**/*.pt
+models/**/*.pth
+models/**/*.joblib
+*.ckpt
+.cache/
+.pytest_cache/
+
+# Local runtime state
+data/inspection_history.db
+data/inspection_history.csv
+*.log

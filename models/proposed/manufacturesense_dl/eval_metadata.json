@@ -1,0 +1,278 @@
+{
+  "val_metrics": {
+    "exact_match_accuracy": 0.8581081081081081,
+    "label_wise_accuracy": 0.9712837837837838,
+    "hamming_loss": 0.028716216216216218,
+    "macro_precision": 0.8033821733821734,
+    "macro_recall": 0.861703764644941,
+    "macro_f1": 0.8266864857191596,
+    "micro_precision": 0.8781512605042017,
+    "micro_recall": 0.9047619047619048,
+    "micro_f1": 0.8912579957356077,
+    "weighted_precision": 0.887848976420405,
+    "weighted_recall": 0.9047619047619048,
+    "weighted_f1": 0.8935034139338043,
+    "thresholds": [
+      0.5,
+      0.525,
+      0.525,
+      0.65,
+      0.65,
+      0.575
+    ],
+    "per_class": {
+      "Surface Defects": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9647058823529412,
+        "f1": 0.9704142011834319,
+        "average_precision": 0.9958245560651215,
+        "support": 85,
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            209,
+            2
+          ],
+          [
+            3,
+            82
+          ]
+        ]
+      },
+      "Dimensional Defects": {
+        "precision": 0.75,
+        "recall": 0.6428571428571429,
+        "f1": 0.6923076923076923,
+        "average_precision": 0.6967999799852048,
+        "support": 14,
+        "threshold": 0.525,
+        "confusion_matrix": [
+          [
+            279,
+            3
+          ],
+          [
+            5,
+            9
+          ]
+        ]
+      },
+      "Material Defects": {
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1": 0.8,
+        "average_precision": 0.8018649261457369,
+        "support": 14,
+        "threshold": 0.525,
+        "confusion_matrix": [
+          [
+            278,
+            4
+          ],
+          [
+            2,
+            12
+          ]
+        ]
+      },
+      "Machine and Equipment Failures": {
+        "precision": 0.9333333333333333,
+        "recall": 0.8974358974358975,
+        "f1": 0.9150326797385621,
+        "average_precision": 0.945351881274164,
+        "support": 78,
+        "threshold": 0.65,
+        "confusion_matrix": [
+          [
+            213,
+            5
+          ],
+          [
+            8,
+            70
+          ]
+        ]
+      },
+      "Process Defects": {
+        "precision": 0.68,
+        "recall": 0.9444444444444444,
+        "f1": 0.7906976744186046,
+        "average_precision": 0.966183574879227,
+        "support": 18,
+        "threshold": 0.65,
+        "confusion_matrix": [
+          [
+            270,
+            8
+          ],
+          [
+            1,
+            17
+          ]
+        ]
+      },
+      "Quality and Compliance Deviations": {
+        "precision": 0.7307692307692307,
+        "recall": 0.8636363636363636,
+        "f1": 0.7916666666666666,
+        "average_precision": 0.8088232653855298,
+        "support": 22,
+        "threshold": 0.575,
+        "confusion_matrix": [
+          [
+            267,
+            7
+          ],
+          [
+            3,
+            19
+          ]
+        ]
+      }
+    }
+  },
+  "test_metrics": {
+    "exact_match_accuracy": 0.8503401360544217,
+    "label_wise_accuracy": 0.9569160997732427,
+    "hamming_loss": 0.04308390022675737,
+    "macro_precision": 0.682215876492985,
+    "macro_recall": 0.682399853807151,
+    "macro_f1": 0.6784565869358495,
+    "micro_precision": 0.8333333333333334,
+    "micro_recall": 0.8333333333333334,
+    "micro_f1": 0.8333333333333334,
+    "weighted_precision": 0.844954150161823,
+    "weighted_recall": 0.8333333333333334,
+    "weighted_f1": 0.8363794492204226,
+    "thresholds": [
+      0.5,
+      0.525,
+      0.525,
+      0.65,
+      0.65,
+      0.575
+    ],
+    "per_class": {
+      "Surface Defects": {
+        "precision": 0.987012987012987,
+        "recall": 0.8941176470588236,
+        "f1": 0.9382716049382716,
+        "average_precision": 0.9772245485705883,
+        "support": 85,
+        "threshold": 0.5,
+        "confusion_matrix": [
+          [
+            208,
+            1
+          ],
+          [
+            9,
+            76
+          ]
+        ]
+      },
+      "Dimensional Defects": {
+        "precision": 0.42857142857142855,
+        "recall": 0.46153846153846156,
+        "f1": 0.4444444444444444,
+        "average_precision": 0.6114712497684633,
+        "support": 13,
+        "threshold": 0.525,
+        "confusion_matrix": [
+          [
+            273,
+            8
+          ],
+          [
+            7,
+            6
+          ]
+        ]
+      },
+      "Material Defects": {
+        "precision": 0.5,
+        "recall": 0.46153846153846156,
+        "f1": 0.48,
+        "average_precision": 0.5184944411442305,
+        "support": 13,
+        "threshold": 0.525,
+        "confusion_matrix": [
+          [
+            275,
+            6
+          ],
+          [
+            7,
+            6
+          ]
+        ]
+      },
+      "Machine and Equipment Failures": {
+        "precision": 0.927710843373494,
+        "recall": 0.9746835443037974,
+        "f1": 0.9506172839506173,
+        "average_precision": 0.9915843599596111,
+        "support": 79,
+        "threshold": 0.65,
+        "confusion_matrix": [
+          [
+            209,
+            6
+          ],
+          [
+            2,
+            77
+          ]
+        ]
+      },
+      "Process Defects": {
+        "precision": 0.7142857142857143,
+        "recall": 0.5882352941176471,
+        "f1": 0.6451612903225806,
+        "average_precision": 0.7191658567995396,
+        "support": 17,
+        "threshold": 0.65,
+        "confusion_matrix": [
+          [
+            273,
+            4
+          ],
+          [
+            7,
+            10
+          ]
+        ]
+      },
+      "Quality and Compliance Deviations": {
+        "precision": 0.5357142857142857,
+        "recall": 0.7142857142857143,
+        "f1": 0.6122448979591837,
+        "average_precision": 0.5661528265962739,
+        "support": 21,
+        "threshold": 0.575,
+        "confusion_matrix": [
+          [
+            260,
+            13
+          ],
+          [
+            6,
+            15
+          ]
+        ]
+      }
+    }
+  },
+  "severity_metrics": {
+    "evaluated_samples": 202,
+    "accuracy": 0.9603960396039604,
+    "macro_f1": 0.9587395696091349,
+    "per_class_f1": {
+      "Low": 0.9565217391304348,
+      "Medium": 0.95,
+      "High": 0.9696969696969697
+    }
+  },
+  "train_duration_sec": 986.452,
+  "inference_ms_per_sample": 30.2046
+}

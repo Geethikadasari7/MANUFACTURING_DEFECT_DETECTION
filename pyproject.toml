@@ -1,0 +1,15 @@
+[project]
+name = "manufacturing-defect-detection"
+version = "1.1.0"
+description = "Deep Learning-Based Defect Detection in Manufacturing using NLP and Transformer-based models."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

@@ -1,0 +1,1 @@
+"""MANUFACTURING_DEFECT_DETECTION core package."""

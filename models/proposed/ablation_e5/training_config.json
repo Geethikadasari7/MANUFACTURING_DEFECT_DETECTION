@@ -1,0 +1,21 @@
+{
+  "experiment_name": "E5: Complete MANUFACTURING_DEFECT_DETECTION",
+  "backbone_name": "distilbert-base-uncased",
+  "seed": 42,
+  "epochs_configured": 3,
+  "epochs_ran": 3,
+  "batch_size": 32,
+  "learning_rate": 3e-05,
+  "weight_decay": 0.01,
+  "dropout": 0.25,
+  "max_seq_length": 80,
+  "use_class_weights": true,
+  "use_augmentation": true,
+  "use_multitask": true,
+  "optimize_thresholds": true,
+  "severity_loss_weight": 0.35,
+  "train_samples_effective": 1771,
+  "val_samples": 302,
+  "test_samples": 309,
+  "device": "cpu"
+}

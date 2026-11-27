@@ -1,0 +1,613 @@
+{
+  "total_test_samples": 294,
+  "exact_match_count": 250,
+  "false_negative_examples": [
+    {
+      "sample_id": "MS_00082",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "AAG received a customer complaint that corrosion had been found by a hospitals central sterile service department on the ball joint of an FC424R blade. Investigation revealed that the corrosion was due to incorrect material used in the manufacturing of the disk spring of the ball joint by the supplier",
+      "true_labels": [
+        "Surface Defects",
+        "Material Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.133,
+        "Dimensional Defects": 0.188,
+        "Material Defects": 0.484,
+        "Machine and Equipment Failures": 0.162,
+        "Process Defects": 0.482,
+        "Quality and Compliance Deviations": 0.784
+      }
+    },
+    {
+      "sample_id": "MS_00244",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Ivoclar Vivadent, Inc. is recalling a lot of ExciTE F DSC Dental Adhesive found to produce a blue green discoloration when used in combination with cements.",
+      "true_labels": [
+        "Surface Defects",
+        "Material Defects"
+      ],
+      "pred_labels": [
+        "Surface Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.583,
+        "Dimensional Defects": 0.108,
+        "Material Defects": 0.462,
+        "Machine and Equipment Failures": 0.094,
+        "Process Defects": 0.426,
+        "Quality and Compliance Deviations": 0.412
+      }
+    },
+    {
+      "sample_id": "MS_00256",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Reports of discoloration (residue) on the pins of the skin tensioner have been received by several customers. Discoloration due to insufficient cleaning of stainless steel pins during passivation process. The residue has been identified as a compound of iron and chlorine.",
+      "true_labels": [
+        "Surface Defects",
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Surface Defects",
+        "Material Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.687,
+        "Dimensional Defects": 0.068,
+        "Material Defects": 0.531,
+        "Machine and Equipment Failures": 0.146,
+        "Process Defects": 0.452,
+        "Quality and Compliance Deviations": 0.346
+      }
+    },
+    {
+      "sample_id": "MS_00276",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "The device had an incorrect printed calibration value on the calibration certificate.",
+      "true_labels": [
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.058,
+        "Dimensional Defects": 0.232,
+        "Material Defects": 0.07,
+        "Machine and Equipment Failures": 0.122,
+        "Process Defects": 0.172,
+        "Quality and Compliance Deviations": 0.658
+      }
+    },
+    {
+      "sample_id": "MS_00419",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Reports of the Vacuette QuickShield Safety Holders breaking during use due to a crack at the holder hub.",
+      "true_labels": [
+        "Surface Defects",
+        "Material Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Surface Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.979,
+        "Dimensional Defects": 0.016,
+        "Material Defects": 0.021,
+        "Machine and Equipment Failures": 0.213,
+        "Process Defects": 0.028,
+        "Quality and Compliance Deviations": 0.035
+      }
+    },
+    {
+      "sample_id": "MS_00495",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Inadequate trocar tip assembly that might yeild parts to patients.",
+      "true_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Normal/Unknown"
+      ],
+      "probs": {
+        "Surface Defects": 0.016,
+        "Dimensional Defects": 0.036,
+        "Material Defects": 0.021,
+        "Machine and Equipment Failures": 0.045,
+        "Process Defects": 0.014,
+        "Quality and Compliance Deviations": 0.032
+      }
+    },
+    {
+      "sample_id": "MS_00518",
+      "source": "Curated_Domain_Calibration",
+      "text": "Feed rate and spindle RPM parameters were entered incorrectly on CNC Lathe-02, producing chatter on batch parts.",
+      "true_labels": [
+        "Surface Defects",
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Normal/Unknown"
+      ],
+      "probs": {
+        "Surface Defects": 0.006,
+        "Dimensional Defects": 0.151,
+        "Material Defects": 0.052,
+        "Machine and Equipment Failures": 0.286,
+        "Process Defects": 0.069,
+        "Quality and Compliance Deviations": 0.06
+      }
+    },
+    {
+      "sample_id": "MS_00578",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Potential for the inner bit to contain a crack, that may or may not be visible, which may lead to metal fragments entering the surgical site and/or delayed disengagment during use.",
+      "true_labels": [
+        "Surface Defects",
+        "Material Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Surface Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.913,
+        "Dimensional Defects": 0.065,
+        "Material Defects": 0.162,
+        "Machine and Equipment Failures": 0.123,
+        "Process Defects": 0.196,
+        "Quality and Compliance Deviations": 0.297
+      }
+    },
+    {
+      "sample_id": "MS_00614",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Distal end of tactile probe may break off during use.",
+      "true_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Normal/Unknown"
+      ],
+      "probs": {
+        "Surface Defects": 0.429,
+        "Dimensional Defects": 0.176,
+        "Material Defects": 0.2,
+        "Machine and Equipment Failures": 0.354,
+        "Process Defects": 0.244,
+        "Quality and Compliance Deviations": 0.464
+      }
+    },
+    {
+      "sample_id": "MS_00628",
+      "source": "Curated_Domain_Calibration",
+      "text": "Sharp machining burrs and rough surface irregularities remain around the drilled mounting holes on the turbine flange.",
+      "true_labels": [
+        "Surface Defects"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Machine and Equipment Failures"
+      ],
+      "probs": {
+        "Surface Defects": 0.118,
+        "Dimensional Defects": 0.618,
+        "Material Defects": 0.148,
+        "Machine and Equipment Failures": 0.693,
+        "Process Defects": 0.153,
+        "Quality and Compliance Deviations": 0.064
+      }
+    },
+    {
+      "sample_id": "MS_00685",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Certain NT2000iX RF generators were serviced using a tool that was subsequently found to be out of tolerance and therefore may not have provided accurate results for potential capacitance failure.",
+      "true_labels": [
+        "Dimensional Defects",
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.063,
+        "Dimensional Defects": 0.384,
+        "Material Defects": 0.385,
+        "Machine and Equipment Failures": 0.147,
+        "Process Defects": 0.595,
+        "Quality and Compliance Deviations": 0.868
+      }
+    },
+    {
+      "sample_id": "MS_00790",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Some hard shell carry case for LIFEPAK 500 and LIFEPAK CR Plus automated external defibrillators may have blocked pressure vent which may make it difficult to open the case after a sudden decrease in altitude (such as in aircraft landng or mountain descent).",
+      "true_labels": [
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.219,
+        "Dimensional Defects": 0.36,
+        "Material Defects": 0.382,
+        "Machine and Equipment Failures": 0.269,
+        "Process Defects": 0.554,
+        "Quality and Compliance Deviations": 0.721
+      }
+    },
+    {
+      "sample_id": "MS_00849",
+      "source": "Curated_Domain_Calibration",
+      "text": "Injection molding barrel zones ran 25\u00b0C below setpoint with excessive hold pressure, producing flash and flow lines.",
+      "true_labels": [
+        "Surface Defects",
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Process Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.037,
+        "Dimensional Defects": 0.238,
+        "Material Defects": 0.215,
+        "Machine and Equipment Failures": 0.607,
+        "Process Defects": 0.714,
+        "Quality and Compliance Deviations": 0.205
+      }
+    },
+    {
+      "sample_id": "MS_00932",
+      "source": "Curated_Domain_Calibration",
+      "text": "Hardness testing across the supplied brass rods ranged from 58 HRB to 84 HRB, indicating inconsistent material properties.",
+      "true_labels": [
+        "Material Defects"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.109,
+        "Dimensional Defects": 0.54,
+        "Material Defects": 0.312,
+        "Machine and Equipment Failures": 0.053,
+        "Process Defects": 0.617,
+        "Quality and Compliance Deviations": 0.673
+      }
+    },
+    {
+      "sample_id": "MS_01093",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Lines on the screw gauge may not placed on the caddy properly which could result in improper measurement of screws. An incorrect gauge could measure a screw to be approximately 1 mm shorter than its actual length.",
+      "true_labels": [
+        "Dimensional Defects",
+        "Material Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.05,
+        "Dimensional Defects": 0.568,
+        "Material Defects": 0.195,
+        "Machine and Equipment Failures": 0.174,
+        "Process Defects": 0.401,
+        "Quality and Compliance Deviations": 0.836
+      }
+    }
+  ],
+  "false_positive_examples": [
+    {
+      "sample_id": "MS_00082",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "AAG received a customer complaint that corrosion had been found by a hospitals central sterile service department on the ball joint of an FC424R blade. Investigation revealed that the corrosion was due to incorrect material used in the manufacturing of the disk spring of the ball joint by the supplier",
+      "true_labels": [
+        "Surface Defects",
+        "Material Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.133,
+        "Dimensional Defects": 0.188,
+        "Material Defects": 0.484,
+        "Machine and Equipment Failures": 0.162,
+        "Process Defects": 0.482,
+        "Quality and Compliance Deviations": 0.784
+      }
+    },
+    {
+      "sample_id": "MS_00092",
+      "source": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text": "#4 CYL EXHAUST PUSH TUBE HAS DENT.",
+      "true_labels": [
+        "Surface Defects"
+      ],
+      "pred_labels": [
+        "Surface Defects",
+        "Machine and Equipment Failures"
+      ],
+      "probs": {
+        "Surface Defects": 0.952,
+        "Dimensional Defects": 0.007,
+        "Material Defects": 0.006,
+        "Machine and Equipment Failures": 0.653,
+        "Process Defects": 0.008,
+        "Quality and Compliance Deviations": 0.005
+      }
+    },
+    {
+      "sample_id": "MS_00125",
+      "source": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text": "L/H ENG, CYL #2 COMPRESSION 20/80; LEAKING OUT OF EXHAUST VA",
+      "true_labels": [
+        "Machine and Equipment Failures"
+      ],
+      "pred_labels": [
+        "Machine and Equipment Failures",
+        "Process Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.068,
+        "Dimensional Defects": 0.047,
+        "Material Defects": 0.132,
+        "Machine and Equipment Failures": 0.916,
+        "Process Defects": 0.741,
+        "Quality and Compliance Deviations": 0.045
+      }
+    },
+    {
+      "sample_id": "MS_00256",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Reports of discoloration (residue) on the pins of the skin tensioner have been received by several customers. Discoloration due to insufficient cleaning of stainless steel pins during passivation process. The residue has been identified as a compound of iron and chlorine.",
+      "true_labels": [
+        "Surface Defects",
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Surface Defects",
+        "Material Defects"
+      ],
+      "probs": {
+        "Surface Defects": 0.687,
+        "Dimensional Defects": 0.068,
+        "Material Defects": 0.531,
+        "Machine and Equipment Failures": 0.146,
+        "Process Defects": 0.452,
+        "Quality and Compliance Deviations": 0.346
+      }
+    },
+    {
+      "sample_id": "MS_00276",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "The device had an incorrect printed calibration value on the calibration certificate.",
+      "true_labels": [
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.058,
+        "Dimensional Defects": 0.232,
+        "Material Defects": 0.07,
+        "Machine and Equipment Failures": 0.122,
+        "Process Defects": 0.172,
+        "Quality and Compliance Deviations": 0.658
+      }
+    },
+    {
+      "sample_id": "MS_00529",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "The data in the National Joint Registry of England, Wales and Northern Ireland (NJREWNI) and Australian Orthopaedic Association National Joint Replacement Registry (AOANJRR) indicate that the first generation JOURNEY BCS Knee System has a revision rate over 1.5 times the primary total knee arthroplasty device class average revision rates reported in those registries.",
+      "true_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.033,
+        "Dimensional Defects": 0.639,
+        "Material Defects": 0.298,
+        "Machine and Equipment Failures": 0.09,
+        "Process Defects": 0.424,
+        "Quality and Compliance Deviations": 0.86
+      }
+    },
+    {
+      "sample_id": "MS_00549",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Mislabeled as to size; 1.55 mm pins are labeled as 2mm.",
+      "true_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.054,
+        "Dimensional Defects": 0.7,
+        "Material Defects": 0.119,
+        "Machine and Equipment Failures": 0.16,
+        "Process Defects": 0.404,
+        "Quality and Compliance Deviations": 0.715
+      }
+    },
+    {
+      "sample_id": "MS_00628",
+      "source": "Curated_Domain_Calibration",
+      "text": "Sharp machining burrs and rough surface irregularities remain around the drilled mounting holes on the turbine flange.",
+      "true_labels": [
+        "Surface Defects"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Machine and Equipment Failures"
+      ],
+      "probs": {
+        "Surface Defects": 0.118,
+        "Dimensional Defects": 0.618,
+        "Material Defects": 0.148,
+        "Machine and Equipment Failures": 0.693,
+        "Process Defects": 0.153,
+        "Quality and Compliance Deviations": 0.064
+      }
+    },
+    {
+      "sample_id": "MS_00685",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Certain NT2000iX RF generators were serviced using a tool that was subsequently found to be out of tolerance and therefore may not have provided accurate results for potential capacitance failure.",
+      "true_labels": [
+        "Dimensional Defects",
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.063,
+        "Dimensional Defects": 0.384,
+        "Material Defects": 0.385,
+        "Machine and Equipment Failures": 0.147,
+        "Process Defects": 0.595,
+        "Quality and Compliance Deviations": 0.868
+      }
+    },
+    {
+      "sample_id": "MS_00790",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "Some hard shell carry case for LIFEPAK 500 and LIFEPAK CR Plus automated external defibrillators may have blocked pressure vent which may make it difficult to open the case after a sudden decrease in altitude (such as in aircraft landng or mountain descent).",
+      "true_labels": [
+        "Process Defects"
+      ],
+      "pred_labels": [
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.219,
+        "Dimensional Defects": 0.36,
+        "Material Defects": 0.382,
+        "Machine and Equipment Failures": 0.269,
+        "Process Defects": 0.554,
+        "Quality and Compliance Deviations": 0.721
+      }
+    },
+    {
+      "sample_id": "MS_00897",
+      "source": "Curated_Domain_Calibration",
+      "text": "Cut bar lengths vary between 248.4 mm and 251.9 mm, exceeding the specified +/- 0.5 mm length tolerance.",
+      "true_labels": [
+        "Dimensional Defects"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.052,
+        "Dimensional Defects": 0.844,
+        "Material Defects": 0.311,
+        "Machine and Equipment Failures": 0.137,
+        "Process Defects": 0.627,
+        "Quality and Compliance Deviations": 0.706
+      }
+    },
+    {
+      "sample_id": "MS_00932",
+      "source": "Curated_Domain_Calibration",
+      "text": "Hardness testing across the supplied brass rods ranged from 58 HRB to 84 HRB, indicating inconsistent material properties.",
+      "true_labels": [
+        "Material Defects"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.109,
+        "Dimensional Defects": 0.54,
+        "Material Defects": 0.312,
+        "Machine and Equipment Failures": 0.053,
+        "Process Defects": 0.617,
+        "Quality and Compliance Deviations": 0.673
+      }
+    },
+    {
+      "sample_id": "MS_01007",
+      "source": "Curated_Domain_Calibration",
+      "text": "Dimensional gauges verified length, width, and thickness; no out-of-tolerance deviations were present in lot 502.",
+      "true_labels": [
+        "Normal/Unknown"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.026,
+        "Dimensional Defects": 0.77,
+        "Material Defects": 0.15,
+        "Machine and Equipment Failures": 0.051,
+        "Process Defects": 0.262,
+        "Quality and Compliance Deviations": 0.707
+      }
+    },
+    {
+      "sample_id": "MS_01049",
+      "source": "OpenFDA_Device_Recalls (Public Domain)",
+      "text": "The outer label does not match the device inside the package. The affected lot of EVOLVE Proline Stem 7.5mm +2 contains a size 9.5mm +4 stem, while the affected lot of EVOLVE Proline Stem 9.5mm +4 contains a size 7.5mm +2 stem.",
+      "true_labels": [
+        "Normal/Unknown"
+      ],
+      "pred_labels": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.037,
+        "Dimensional Defects": 0.743,
+        "Material Defects": 0.274,
+        "Machine and Equipment Failures": 0.135,
+        "Process Defects": 0.58,
+        "Quality and Compliance Deviations": 0.888
+      }
+    },
+    {
+      "sample_id": "MS_01223",
+      "source": "Curated_Domain_Calibration",
+      "text": "Curing oven over-temperature at 260\u00b0C discolored the coated sheet surface and caused the batch to fail adhesion compliance testing.",
+      "true_labels": [
+        "Surface Defects",
+        "Process Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "pred_labels": [
+        "Material Defects",
+        "Process Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "probs": {
+        "Surface Defects": 0.36,
+        "Dimensional Defects": 0.281,
+        "Material Defects": 0.757,
+        "Machine and Equipment Failures": 0.129,
+        "Process Defects": 0.679,
+        "Quality and Compliance Deviations": 0.625
+      }
+    }
+  ],
+  "total_fn_samples": 29,
+  "total_fp_samples": 30
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "experiment_name": "E5: Complete MANUFACTURING_DEFECT_DETECTION",
+  "backbone_name": "distilbert-base-uncased",
+  "dropout": 0.25,
+  "max_seq_length": 80,
+  "thresholds": [
+    0.475,
+    0.575,
+    0.55,
+    0.625,
+    0.575,
+    0.775
+  ]
+}

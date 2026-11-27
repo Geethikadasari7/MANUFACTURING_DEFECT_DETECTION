@@ -1,0 +1,21 @@
+{
+  "experiment_name": "MANUFACTURING_DEFECT_DETECTION (seed=42)",
+  "backbone_name": "distilbert-base-uncased",
+  "seed": 42,
+  "epochs_configured": 4,
+  "epochs_ran": 4,
+  "batch_size": 16,
+  "learning_rate": 3e-05,
+  "weight_decay": 0.01,
+  "dropout": 0.25,
+  "max_seq_length": 96,
+  "use_class_weights": true,
+  "use_augmentation": true,
+  "use_multitask": true,
+  "optimize_thresholds": true,
+  "severity_loss_weight": 0.35,
+  "train_samples_effective": 1688,
+  "val_samples": 296,
+  "test_samples": 294,
+  "device": "cpu"
+}

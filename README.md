@@ -1,0 +1,318 @@
+
+# MANUFACTURING_DEFECT_DETECTION
+
+**Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
+
+An individual capstone and placement project independently developed and maintained by me to detect and classify manufacturing defects from unstructured text reports and documents using Natural Language Processing (NLP) and Deep Learning.
+
+- **Project / Repository:** `MANUFACTURING_DEFECT_DETECTION`
+- **Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
+- **Development Type:** Individually developed and maintained (Team Size: 1)
+
+---
+
+## Why I Built This
+
+In manufacturing plants, quality inspectors, suppliers, and maintenance technicians generate large amounts of textual information, including inspection logs, Non-Conformance Reports (NCRs), material test notes, and machine maintenance tickets.
+
+Manually reviewing these documents takes time, while simple keyword-based searches often fail to understand the actual context.
+
+For example:
+
+- "The product has a crack." → Defect
+- "The product was inspected for cracks and none were found." → Normal (Negation)
+- "The previous batch had cracks, but the current batch passed." → Historical issue, current batch is fine
+- "Batch on hold pending lab results." → Uncertain / Insufficient Information
+
+I developed this system to run **locally on a normal laptop**, without requiring paid OpenAI or Gemini API keys. I also wanted to compare traditional Machine Learning approaches against a fine-tuned Transformer model (DistilBERT).
+
+> **Note:** This tool classifies reported defects in text to help speed up document review. It does not physically inspect parts or replace a human QA engineer.
+
+---
+
+## Project Architecture
+
+The project follows two major workflows: model development and document classification.
+
+### Architecture Diagram
+
+```mermaid
+flowchart TB
+    subgraph A["1. Dataset Collection and Preparation"]
+        A1["MaintIE Dataset"]
+        A2["Cleaned MaintNet"]
+        A3["OpenFDA Device Recalls"]
+        A4["Curated Edge Cases"]
+        A1 --> B["Dataset Integration"]
+        A2 --> B
+        A3 --> B
+        A4 --> B
+        B --> C["Data Cleaning and Preprocessing"]
+        C --> D["Train / Validation / Test Split"]
+    end
+
+    subgraph E["2. Model Training and Evaluation"]
+        D --> E1["TF-IDF Features"]
+        D --> E2["Tokenization"]
+        E1 --> F1["Logistic Regression and Linear SVM"]
+        E1 --> F2["BiLSTM"]
+        E2 --> F3["DistilBERT Fine-Tuning"]
+        F1 --> G["Model Evaluation"]
+        F2 --> G
+        F3 --> G
+        G --> H["Saved Model Weights"]
+    end
+
+    subgraph I["3. Document Classification Application"]
+        I1["User Uploads Document"]
+        I1 --> I2["PDF / DOCX / TXT / CSV"]
+        I2 --> I3["Text Extraction"]
+        I3 --> I4["Text Cleaning and Preprocessing"]
+        I4 --> I5["Trained DistilBERT Model"]
+        H --> I5
+        I5 --> I6["Multi-Label Defect Classification"]
+        I6 --> I7["Defect Categories and Severity"]
+        I7 --> I8["Evidence Highlighting and Results"]
+        I8 --> I9["Streamlit Dashboard"]
+    end
+```
+
+### Project Workflow
+
+1. **Dataset Collection:** I collected industrial text data from MaintIE, Cleaned MaintNet, and OpenFDA Device Recalls, along with a small curated dataset for edge cases.
+2. **Data Preprocessing:** Cleaned the text, handled duplicate records, and prepared training, validation, and testing datasets.
+3. **Feature Extraction:** Used TF-IDF for traditional ML models and tokenization for deep learning models.
+4. **Model Training:** Implemented Logistic Regression, Linear SVM, BiLSTM, and fine-tuned DistilBERT.
+5. **Model Evaluation:** Compared models using Macro F1, Micro F1, Exact Match Accuracy, Hamming Loss, and inference latency.
+6. **Document Processing:** Implemented extraction of text from PDF, DOCX, TXT, and CSV files.
+7. **Defect Prediction:** Used the trained model to identify multiple defect categories from uploaded documents.
+8. **Visualization:** Developed a Streamlit application to display predictions, evidence, and classification results.
+
+---
+
+## Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python 3.11 |
+| Deep Learning | PyTorch |
+| NLP and Transformers | Hugging Face Transformers, DistilBERT |
+| Machine Learning | Scikit-learn |
+| Text Processing | NLTK, TF-IDF |
+| Data Processing | Pandas, NumPy, SciPy |
+| Document Extraction | PyMuPDF, python-docx |
+| OCR | Tesseract OCR |
+| Frontend | Streamlit |
+| Visualization | Plotly, Matplotlib |
+| Testing | Pytest |
+
+---
+
+## Defect Categories Supported
+
+The system supports **multi-label classification**, meaning one report can contain multiple defects simultaneously.
+
+1. **Surface Defects:** Scratches, cracks, dents, pitting, and corrosion.
+2. **Dimensional Defects:** Incorrect length, width, thickness, out-of-tolerance measurements, and misalignment.
+3. **Material Defects:** Contamination, moisture, incorrect alloy/composition, and porosity.
+4. **Machine and Equipment Failures:** Motor overheating, bearing failure, vibration, and oil/hydraulic leaks.
+5. **Process Defects:** Incorrect temperature/pressure, improper curing, mixing ratio errors, and welding defects.
+6. **Quality and Compliance Deviations:** Failed inspections, incorrect weight, and missing QA documents or labels.
+
+Additional classification outcomes:
+
+- **Normal / No Defect:** Includes negation, historical, resolved, and hypothetical cases.
+- **Uncertain / Insufficient Information:** Used when the available text does not provide enough evidence for a reliable classification.
+
+---
+
+## Dataset and Models
+
+I combined real public industrial datasets (approximately 96% of the dataset) with a small curated dataset (approximately 4%) to handle negation and edge cases.
+
+### Datasets Used
+
+- **MaintIE (MIT License):** Industrial maintenance work orders.
+- **Cleaned MaintNet:** Mechanical and aviation maintenance logs, including "no defect/no leak" inspection sign-offs.
+- **OpenFDA Device Recalls (Public Domain):** Manufacturing quality, process, and material recall texts.
+- **External Validation Dataset:** 114 unseen records with zero synthetic records, sourced from CPSC 2023+ Recalls, NHTSA Vehicle Recalls, and held-out MaintNet normal checks.
+
+### Dataset Preparation
+
+After auditing the initial dataset split (`v1`), I cleaned OpenFDA software/design noise and corrected near-duplicate grouping.
+
+The final dataset version (`v2`) contains **1,939 records**, split into 70/15/15:
+
+| Dataset | Records |
+|---|---:|
+| Training | 1,349 |
+| Validation | 296 |
+| Testing | 294 |
+| **Total** | **1,939** |
+
+### Models Implemented
+
+- TF-IDF + Logistic Regression
+- TF-IDF + Linear SVM
+- BiLSTM using PyTorch
+- MANUFACTURING_DEFECT_DETECTION (Proposed fine-tuned DistilBERT)
+
+---
+
+## Results and Performance Evaluation
+
+### Internal Test Set (v2, n = 294)
+
+| Model | Macro F1 | Micro F1 | Exact Match Accuracy | Latency (ms/sample) |
+|---|---:|---:|---:|---:|
+| TF-IDF + Logistic Regression | **0.7218** | 0.8297 | 0.8333 | 0.035 |
+| TF-IDF + Linear SVM | 0.6300 | 0.8109 | 0.8265 | 0.076 |
+| BiLSTM (PyTorch) | 0.6446 | 0.8035 | 0.8265 | 0.864 |
+| **MANUFACTURING_DEFECT_DETECTION (DistilBERT, seed=42)** | 0.6785 | **0.8333** | **0.8503** | 29.198 |
+
+### Multi-Seed Evaluation
+
+For the proposed MANUFACTURING_DEFECT_DETECTION DistilBERT model, I conducted experiments using three random seeds (42, 123, and 456).
+
+- **Macro F1:** 0.6676 ± 0.0112
+- **Micro F1:** 0.8334 ± 0.0069
+- **Severity Accuracy:** 0.9554 ± 0.0040
+
+### External Validation (n = 114)
+
+The models were evaluated on completely unseen external recall reports from CPSC, NHTSA, and held-out MaintNet records.
+
+| Model | Macro F1 | Micro F1 | Hamming Loss |
+|---|---:|---:|---:|
+| Logistic Regression | 0.3508 | 0.3563 | 0.3012 |
+| Linear SVM | 0.2857 | 0.3750 | 0.2193 |
+| BiLSTM | 0.3950 | 0.4211 | 0.2734 |
+| **MANUFACTURING_DEFECT_DETECTION** | **0.4407** | **0.5448** | **0.1857** |
+
+### Key Findings
+
+Although Logistic Regression performed well on familiar in-domain terminology, my DistilBERT model achieved better generalization on completely unseen external recall reports.
+
+MANUFACTURING_DEFECT_DETECTION achieved the highest external Macro F1 and Micro F1, along with the lowest Hamming Loss among the evaluated models.
+
+### Model Comparison
+
+![Model Comparison](experiments/plots/model_comparison_metrics.png)
+
+---
+
+## How to Run Locally
+
+The trained model weights (`*.pt`, `*.joblib`) are excluded from Git using `.gitignore`.
+
+After cloning the repository, follow these steps to set up the environment, prepare the datasets, train the models, and launch the application.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION.git
+
+cd MANUFACTURING_DEFECT_DETECTION
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+pip install -r requirements.txt
+```
+
+### 3. Prepare the Dataset
+
+```bash
+python scripts/prepare_dataset.py
+```
+
+### 4. Train the Models
+
+```bash
+python scripts/train_baselines.py
+
+python scripts/train_bilstm.py
+
+python scripts/run_multiseed_proposed.py
+```
+
+### 5. Evaluate the Models
+
+```bash
+python scripts/evaluate_models.py
+
+python scripts/evaluate_external.py --tag v2
+
+python scripts/generate_comparison.py
+```
+
+### 6. Run Tests
+
+```bash
+pytest -v
+```
+
+### 7. Launch the Application
+
+```bash
+python run.py
+```
+
+Alternatively, the DistilBERT model can be trained using Google Colab GPU through the notebook:
+
+`notebooks/ManufactureSense_Colab_Training.ipynb`
+
+---
+
+## Key Features
+
+- Multi-label manufacturing defect classification.
+- DistilBERT-based deep learning model.
+- Traditional ML and BiLSTM baseline comparisons.
+- Detection of negation and historical defect references.
+- Support for PDF, DOCX, TXT, and CSV documents.
+- Optional OCR support for scanned PDFs.
+- Evidence highlighting for document review.
+- Local execution without paid LLM API keys.
+- Interactive Streamlit dashboard.
+- Model evaluation using internal and external datasets.
+
+---
+
+## Known Limitations
+
+- Labels on MaintIE Silver, MaintNet, and severity tiers were derived from existing tags and rule-based heuristics rather than manual factory QA sign-offs.
+- External recall phrasing, especially consumer product recalls from CPSC, still reduces recall for Machine and Equipment Failures and Dimensional Defects.
+- Scanned image-only PDFs require Tesseract OCR to be installed and configured in the system PATH.
+- Digital PDFs, DOCX, TXT, and CSV files work without additional OCR configuration.
+- The system supports document-based defect classification and does not replace physical quality inspections.
+
+---
+
+## Future Enhancements
+
+- Expand the industrial dataset with additional manufacturing inspection reports.
+- Improve classification accuracy for rare defect categories.
+- Enhance handling of complex negation and historical references.
+- Add multilingual manufacturing document support.
+- Explore deployment options for industrial quality management systems.
+
+---
+
+## Author
+
+**Developed independently by me as a capstone and placement project.**
+
+**GitHub:** [Geethikadasari7](https://github.com/Geethikadasari7)
+
+**Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
+
+**Repository:** [Geethikadasari7/MANUFACTURING_DEFECT_DETECTION](https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION)
+
+**Technologies:** Python | NLP | Deep Learning | PyTorch | DistilBERT | Scikit-learn | Streamlit

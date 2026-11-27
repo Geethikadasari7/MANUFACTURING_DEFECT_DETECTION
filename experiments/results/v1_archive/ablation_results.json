@@ -1,0 +1,196 @@
+{
+  "table": [
+    {
+      "Experiment": "E1",
+      "Configuration": "E1: Base DistilBERT",
+      "Macro F1": 0.3963,
+      "Micro F1": 0.774,
+      "Macro Recall": 0.3683,
+      "Hamming Loss": 0.0507,
+      "Inference (ms/sample)": 25.42,
+      "Train Time (s)": 511.2
+    },
+    {
+      "Experiment": "E2",
+      "Configuration": "E2: DistilBERT + Class Weighting",
+      "Macro F1": 0.6531,
+      "Micro F1": 0.7907,
+      "Macro Recall": 0.7081,
+      "Hamming Loss": 0.0583,
+      "Inference (ms/sample)": 25.036,
+      "Train Time (s)": 494.6
+    },
+    {
+      "Experiment": "E3",
+      "Configuration": "E3: DistilBERT + Domain Augmentation",
+      "Macro F1": 0.6223,
+      "Micro F1": 0.7984,
+      "Macro Recall": 0.6329,
+      "Hamming Loss": 0.0534,
+      "Inference (ms/sample)": 24.978,
+      "Train Time (s)": 612.7
+    },
+    {
+      "Experiment": "E4",
+      "Configuration": "E4: DistilBERT + Multi-Task Learning",
+      "Macro F1": 0.4238,
+      "Micro F1": 0.6422,
+      "Macro Recall": 0.4434,
+      "Hamming Loss": 0.0895,
+      "Inference (ms/sample)": 25.157,
+      "Train Time (s)": 487.9
+    },
+    {
+      "Experiment": "E5",
+      "Configuration": "E5: Complete MANUFACTURING_DEFECT_DETECTION",
+      "Macro F1": 0.6659,
+      "Micro F1": 0.7846,
+      "Macro Recall": 0.7236,
+      "Hamming Loss": 0.0604,
+      "Inference (ms/sample)": 24.952,
+      "Train Time (s)": 609.0
+    }
+  ],
+  "details": {
+    "E1": {
+      "Experiment": "E1",
+      "Configuration": "E1: Base DistilBERT",
+      "Macro F1": 0.3963,
+      "Micro F1": 0.774,
+      "Macro Recall": 0.3683,
+      "Hamming Loss": 0.0507,
+      "Inference (ms/sample)": 25.42,
+      "Train Time (s)": 511.2,
+      "per_class_recall": {
+        "Surface Defects": 0.9767,
+        "Dimensional Defects": 0.0,
+        "Material Defects": 0.0,
+        "Machine and Equipment Failures": 0.8333,
+        "Process Defects": 0.0,
+        "Quality and Compliance Deviations": 0.4
+      },
+      "severity_metrics": {
+        "evaluated_samples": 219,
+        "accuracy": 0.1506849315068493,
+        "macro_f1": 0.1083743842364532,
+        "per_class_f1": {
+          "Low": 0.0,
+          "Medium": 0.3251231527093596,
+          "High": 0.0
+        }
+      }
+    },
+    "E2": {
+      "Experiment": "E2",
+      "Configuration": "E2: DistilBERT + Class Weighting",
+      "Macro F1": 0.6531,
+      "Micro F1": 0.7907,
+      "Macro Recall": 0.7081,
+      "Hamming Loss": 0.0583,
+      "Inference (ms/sample)": 25.036,
+      "Train Time (s)": 494.6,
+      "per_class_recall": {
+        "Surface Defects": 1.0,
+        "Dimensional Defects": 0.5263,
+        "Material Defects": 0.6429,
+        "Machine and Equipment Failures": 0.8462,
+        "Process Defects": 0.3333,
+        "Quality and Compliance Deviations": 0.9
+      },
+      "severity_metrics": {
+        "evaluated_samples": 219,
+        "accuracy": 0.1598173515981735,
+        "macro_f1": 0.13120510774142058,
+        "per_class_f1": {
+          "Low": 0.0,
+          "Medium": 0.27932960893854747,
+          "High": 0.11428571428571428
+        }
+      }
+    },
+    "E3": {
+      "Experiment": "E3",
+      "Configuration": "E3: DistilBERT + Domain Augmentation",
+      "Macro F1": 0.6223,
+      "Micro F1": 0.7984,
+      "Macro Recall": 0.6329,
+      "Hamming Loss": 0.0534,
+      "Inference (ms/sample)": 24.978,
+      "Train Time (s)": 612.7,
+      "per_class_recall": {
+        "Surface Defects": 1.0,
+        "Dimensional Defects": 0.4737,
+        "Material Defects": 0.2143,
+        "Machine and Equipment Failures": 0.8205,
+        "Process Defects": 0.3889,
+        "Quality and Compliance Deviations": 0.9
+      },
+      "severity_metrics": {
+        "evaluated_samples": 219,
+        "accuracy": 0.1552511415525114,
+        "macro_f1": 0.1372247823860727,
+        "per_class_f1": {
+          "Low": 0.07142857142857142,
+          "Medium": 0.26881720430107525,
+          "High": 0.07142857142857142
+        }
+      }
+    },
+    "E4": {
+      "Experiment": "E4",
+      "Configuration": "E4: DistilBERT + Multi-Task Learning",
+      "Macro F1": 0.4238,
+      "Micro F1": 0.6422,
+      "Macro Recall": 0.4434,
+      "Hamming Loss": 0.0895,
+      "Inference (ms/sample)": 25.157,
+      "Train Time (s)": 487.9,
+      "per_class_recall": {
+        "Surface Defects": 0.9767,
+        "Dimensional Defects": 0.3684,
+        "Material Defects": 0.0714,
+        "Machine and Equipment Failures": 0.4103,
+        "Process Defects": 0.0,
+        "Quality and Compliance Deviations": 0.8333
+      },
+      "severity_metrics": {
+        "evaluated_samples": 219,
+        "accuracy": 0.9497716894977168,
+        "macro_f1": 0.9199509415167059,
+        "per_class_f1": {
+          "Low": 0.9090909090909091,
+          "Medium": 0.8735632183908046,
+          "High": 0.9771986970684039
+        }
+      }
+    },
+    "E5": {
+      "Experiment": "E5",
+      "Configuration": "E5: Complete MANUFACTURING_DEFECT_DETECTION",
+      "Macro F1": 0.6659,
+      "Micro F1": 0.7846,
+      "Macro Recall": 0.7236,
+      "Hamming Loss": 0.0604,
+      "Inference (ms/sample)": 24.952,
+      "Train Time (s)": 609.0,
+      "per_class_recall": {
+        "Surface Defects": 1.0,
+        "Dimensional Defects": 0.7895,
+        "Material Defects": 0.3571,
+        "Machine and Equipment Failures": 0.7949,
+        "Process Defects": 0.5,
+        "Quality and Compliance Deviations": 0.9
+      },
+      "severity_metrics": {
+        "evaluated_samples": 219,
+        "accuracy": 0.958904109589041,
+        "macro_f1": 0.9412012270068288,
+        "per_class_f1": {
+          "Low": 0.9545454545454546,
+          "Medium": 0.891566265060241,
+          "High": 0.977491961414791
+        }
+      }
+    }
+  }
+}

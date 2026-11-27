@@ -1,0 +1,165 @@
+{
+  "streamlit_health_ok": true,
+  "streamlit_http_status": 200,
+  "text_scenarios": {
+    "surface_defect": {
+      "defect_present": "Yes",
+      "finding_type": "Explicitly Stated Defect",
+      "categories": [
+        "Surface Defects"
+      ],
+      "severity": "High",
+      "evidence_spans": [
+        "visible scratches"
+      ],
+      "inference_ms": 36.23
+    },
+    "material_defect": {
+      "defect_present": "Yes",
+      "finding_type": "Explicitly Stated Defect",
+      "categories": [
+        "Material Defects"
+      ],
+      "severity": "High",
+      "evidence_spans": [
+        "excessive moisture",
+        "foreign particles"
+      ],
+      "inference_ms": 33.11
+    },
+    "process_defect": {
+      "defect_present": "Yes",
+      "finding_type": "Explicitly Stated Defect",
+      "categories": [
+        "Process Defects"
+      ],
+      "severity": "High",
+      "evidence_spans": [
+        "temperature reached",
+        "exceeding the specified operating limit"
+      ],
+      "inference_ms": 31.29
+    },
+    "multi_defect_single_line": {
+      "defect_present": "Yes",
+      "finding_type": "Explicitly Stated Defect",
+      "categories": [
+        "Surface Defects",
+        "Machine and Equipment Failures"
+      ],
+      "severity": "High",
+      "evidence_spans": [
+        "CRACKED",
+        "LEAKING OIL"
+      ],
+      "inference_ms": 28.3
+    },
+    "normal": {
+      "defect_present": "No",
+      "finding_type": "Normal Operation",
+      "categories": [],
+      "severity": "Unknown",
+      "evidence_spans": [],
+      "inference_ms": 23.17
+    },
+    "negation": {
+      "defect_present": "No",
+      "finding_type": "Negated / Normal",
+      "categories": [],
+      "severity": "Unknown",
+      "evidence_spans": [],
+      "inference_ms": 13.74
+    },
+    "historical": {
+      "defect_present": "No",
+      "finding_type": "Historical Reference (Current Batch Normal)",
+      "categories": [],
+      "severity": "Unknown",
+      "evidence_spans": [],
+      "inference_ms": 12.77
+    },
+    "resolved": {
+      "defect_present": "No",
+      "finding_type": "Resolved Historical Issue",
+      "categories": [],
+      "severity": "Unknown",
+      "evidence_spans": [],
+      "inference_ms": 16.06
+    },
+    "hypothetical": {
+      "defect_present": "No",
+      "finding_type": "Hypothetical Scenario",
+      "categories": [],
+      "severity": "Unknown",
+      "evidence_spans": [],
+      "inference_ms": 18.88
+    },
+    "unknown": {
+      "defect_present": "Uncertain",
+      "finding_type": "Uncertain Finding",
+      "categories": [],
+      "severity": "Unknown",
+      "evidence_spans": [],
+      "inference_ms": 32.73
+    }
+  },
+  "document_uploads": {
+    "test_report.pdf": {
+      "file_type": "PDF",
+      "num_sections": 2,
+      "defect_present": "Yes",
+      "categories": [
+        "Surface Defects",
+        "Dimensional Defects"
+      ],
+      "severity": "High",
+      "evidence_count": 2,
+      "csv_export_bytes": 734,
+      "md_export_bytes": 1081,
+      "json_export_bytes": 3052
+    },
+    "test_report.docx": {
+      "file_type": "DOCX",
+      "num_sections": 2,
+      "defect_present": "Yes",
+      "categories": [
+        "Machine and Equipment Failures"
+      ],
+      "severity": "Medium",
+      "evidence_count": 1,
+      "csv_export_bytes": 723,
+      "md_export_bytes": 906,
+      "json_export_bytes": 2597
+    },
+    "sample_inspection_report.txt": {
+      "file_type": "TXT",
+      "num_sections": 5,
+      "defect_present": "Yes",
+      "categories": [
+        "Dimensional Defects",
+        "Quality and Compliance Deviations",
+        "Machine and Equipment Failures"
+      ],
+      "severity": "High",
+      "evidence_count": 3,
+      "csv_export_bytes": 2722,
+      "md_export_bytes": 2761,
+      "json_export_bytes": 7211
+    },
+    "sample_batch_logs.csv": {
+      "file_type": "CSV",
+      "num_sections": 4,
+      "defect_present": "Yes",
+      "categories": [
+        "Material Defects",
+        "Process Defects",
+        "Quality and Compliance Deviations"
+      ],
+      "severity": "High",
+      "evidence_count": 5,
+      "csv_export_bytes": 2061,
+      "md_export_bytes": 2160,
+      "json_export_bytes": 6611
+    }
+  }
+}

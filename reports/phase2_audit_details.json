@@ -1,0 +1,2309 @@
+{
+  "cross_split_near_duplicates": [
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.8,
+      "id_a": "MS_00706",
+      "id_b": "MS_00708",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Gold (MIT)",
+      "text_a": "N hour mechanical inspection hydraulic cylinder bucket unit",
+      "text_b": "N hour mechanical inspection hydraulic cylinder bucket right hand unit"
+    },
+    {
+      "split_a": "val",
+      "split_b": "train",
+      "jaccard": 0.818,
+      "id_a": "MS_00708",
+      "id_b": "MS_01438",
+      "source_a": "MaintIE_Gold (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "N hour mechanical inspection hydraulic cylinder bucket right hand unit",
+      "text_b": "N hour mechanical inspection hydraulic cylinder bucket left hand unit"
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_01063",
+      "id_b": "MS_01677",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "dragline unit N weekly service mechanical",
+      "text_b": "unit - N weekly service mechanical"
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00577",
+      "id_b": "MS_01301",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "unit unit - N weekly service electrical",
+      "text_b": "dragline unit N weekly service electrical"
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00830",
+      "id_b": "MS_01301",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "unit - N weekly service electrical",
+      "text_b": "dragline unit N weekly service electrical"
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_00122",
+      "id_b": "MS_01801",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "N hour inspection mast raise cylinder pin right hand up unit",
+      "text_b": "N hour inspection mast raise cylinder pin left hand up unit"
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "jaccard": 0.8,
+      "id_a": "MS_00945",
+      "id_b": "MS_01497",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "FRONT R/H BAFFLE SIDE HAS A CRACK BY SCREW.",
+      "text_b": "R/H BAFFLE FRONT SIDE HAS A CRACK."
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.8,
+      "id_a": "MS_00220",
+      "id_b": "MS_01291",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#3 CYL ON R/H ENGINE HAS LOW COMPRESSION.",
+      "text_b": "#3 CYL ON R/H ENG HAS LOW COMPRESSION."
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00840",
+      "id_b": "MS_01112",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "LOW COMPRESSION ON CYL #3 (55).",
+      "text_b": "LOW COMPRESSION ON #3 CYL."
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_00118",
+      "id_b": "MS_00396",
+      "source_a": "MaintIE_Gold (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "unit N week air compressor service",
+      "text_b": "N week air compressor service"
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "jaccard": 0.833,
+      "id_a": "MS_00923",
+      "id_b": "MS_01488",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Gold (MIT)",
+      "text_a": "unit replace cracked front quarter window",
+      "text_b": "unit front window cracked replace"
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00758",
+      "id_b": "MS_01660",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "clean mobile workshop week N - date",
+      "text_b": "clean mobile workshop week date"
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.8,
+      "id_a": "MS_01631",
+      "id_b": "MS_01689",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "PERFORMED GROUND RUN, NO DEFECTS NOTED. OPS GOOD.",
+      "text_b": "PERFORMED GROUND RUN, NO DEFECTS NOTED. OPS CK'ED GOOD."
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.8,
+      "id_a": "MS_01631",
+      "id_b": "MS_01696",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "PERFORMED GROUND RUN, NO DEFECTS NOTED. OPS GOOD.",
+      "text_b": "PERFORMED GROUND RUN, OPS CK'ED GOOD. NO DEFECTS NOTED."
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "jaccard": 0.833,
+      "id_a": "MS_00988",
+      "id_b": "MS_01773",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "unit repair brake release fault",
+      "text_b": "unit repair park brake release fault"
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_00741",
+      "id_b": "MS_00995",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#3 AFT BAFFLE BRACKET IS CRACKED.",
+      "text_b": "#3 BAFFLE BRACKET IS CRACKED."
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00637",
+      "id_b": "MS_01350",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Gold (MIT)",
+      "text_a": "unit replace leaking steering cylinder TBC",
+      "text_b": "unit - replace leaking steering cylinder"
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.8,
+      "id_a": "MS_00205",
+      "id_b": "MS_00213",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "R/H ENGINE #2, 3, 4 INTAKE GASKETS ARE LEAKING.",
+      "text_b": "R/H #3 & 4 INTAKE GASKETS ARE LEAKING."
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00685",
+      "id_b": "MS_01658",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#2, 3 & 4 INTAKE GASKETS LEAKING.",
+      "text_b": "#3 & 2 INTAKE GASKETS LEAKING."
+    },
+    {
+      "split_a": "val",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_01306",
+      "id_b": "MS_01639",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#2 CYL INTAKE GASKET LEAKING.",
+      "text_b": "#2 CYL INTAKE GASKET IS LEAKING."
+    },
+    {
+      "split_a": "val",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_01306",
+      "id_b": "MS_01742",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#2 CYL INTAKE GASKET LEAKING.",
+      "text_b": "INTAKE GASKET TO CYL #2 LEAKING."
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "jaccard": 0.8,
+      "id_a": "MS_01534",
+      "id_b": "MS_01779",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#2 & 4 INTAKE GASKETS LEAKING ON L/H ENGINE.",
+      "text_b": "#2 & 4 INTAKE GASKET LEAKING ON L/H ENGINE."
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00591",
+      "id_b": "MS_01046",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "inspect unit number N pulley",
+      "text_b": "inspect unit tail pulley number N"
+    },
+    {
+      "split_a": "train",
+      "split_b": "val",
+      "jaccard": 0.833,
+      "id_a": "MS_00596",
+      "id_b": "MS_01046",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "inspect pulley number N unit",
+      "text_b": "inspect unit tail pulley number N"
+    },
+    {
+      "split_a": "val",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_00123",
+      "id_b": "MS_01003",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#4, 1 & 3 ROCKER COVERS LEAKING.",
+      "text_b": "#4 & 1 ROCKER COVERS LEAKING."
+    },
+    {
+      "split_a": "val",
+      "split_b": "test",
+      "jaccard": 0.8,
+      "id_a": "MS_00835",
+      "id_b": "MS_02017",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "ROCKER COVERS 1 & 2 LEAKING ON L/H ENGINE.",
+      "text_b": "#2 & 3 ROCKER COVERS LEAKING ON L/H ENGINE."
+    },
+    {
+      "split_a": "train",
+      "split_b": "test",
+      "jaccard": 0.8,
+      "id_a": "MS_01312",
+      "id_b": "MS_02017",
+      "source_a": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "source_b": "Cleaned_MaintNet (Akhbardeh et al., 2020)",
+      "text_a": "#2, 3 ROCKER COVERS LEAKING ON R/H ENGINE.",
+      "text_b": "#2 & 3 ROCKER COVERS LEAKING ON L/H ENGINE."
+    },
+    {
+      "split_a": "val",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_01253",
+      "id_b": "MS_01914",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "unit repair bottom step bent cabin",
+      "text_b": "unit repair bent cabin step"
+    },
+    {
+      "split_a": "val",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_00105",
+      "id_b": "MS_00506",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "check and adjust all drag brakes",
+      "text_b": "check and adjust all brakes"
+    },
+    {
+      "split_a": "test",
+      "split_b": "train",
+      "jaccard": 0.833,
+      "id_a": "MS_00484",
+      "id_b": "MS_01359",
+      "source_a": "MaintIE_Silver (MIT)",
+      "source_b": "MaintIE_Silver (MIT)",
+      "text_a": "unit replace cracked door window text",
+      "text_b": "unit replace cracked door window"
+    }
+  ],
+  "openfda_nature_counts": {
+    "Manufacturing Defect": 138,
+    "Regulatory / Documentation Issue": 56,
+    "Unknown / Ambiguous": 58,
+    "Design Defect": 38,
+    "Software Defect": 36
+  },
+  "openfda_examples": {
+    "Manufacturing Defect": [
+      [
+        "MS_00015",
+        "Mixed-up of materials/components",
+        "Material Defects; Machine and Equipment Failures",
+        "Potential presence of leaks from the cassettes, which may be present due to an incomplete seal of the sheeting to the cassette. A leaking ca"
+      ],
+      [
+        "MS_00060",
+        "Component change control",
+        "Material Defects; Machine and Equipment Failures",
+        "Pillow valve included in the FMS Duo outflow tubing set and the FMS Solo intermediary tubing set may not perform as intended. may result in "
+      ],
+      [
+        "MS_00064",
+        "Process control",
+        "Surface Defects; Process Defects",
+        "The chrome surface of the push brace can crack during use, potentially cutting the user."
+      ],
+      [
+        "MS_00072",
+        "Under Investigation by firm",
+        "Surface Defects; Dimensional Defects; Quality and Compliance Deviations",
+        "The outer sterile package cavity has a corner wall thickness that is below the specification. The thin corner wall could potentially crack d"
+      ],
+      [
+        "MS_00078",
+        "Device Design",
+        "Surface Defects",
+        "A small number of batches may crack or break if exposed to certain chemicals, like certain cleaning agents."
+      ],
+      [
+        "MS_00089",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "Stryker Orthopaedics had identified that specific lots of Trident PSL Acetabular shells may have a dimensional discrepancy. The deviation re"
+      ],
+      [
+        "MS_00103",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Wound dressing failed to meet sterility specifications."
+      ],
+      [
+        "MS_00124",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "The seal integrity of the outer product pouch may be compromised due to partial delamination of the two layers that make up part of the pouc"
+      ],
+      [
+        "MS_00129",
+        "Process control",
+        "Process Defects",
+        "Weld defect- the weld between the post body and the screw was not properly formed and can fail, even when minimal force is used."
+      ],
+      [
+        "MS_00138",
+        "Under Investigation by firm",
+        "Surface Defects",
+        "Some implant vial caps in the recalled implant lot may inadvertently crack as the result of a manufacturing assembly condition."
+      ],
+      [
+        "MS_00158",
+        "Other",
+        "Material Defects",
+        "Aspiration errors in the conjugate component due to microbial contamination of the conjugate."
+      ],
+      [
+        "MS_00185",
+        "Process control",
+        "Process Defects",
+        "The affected lots may be packaged in syringes which include an incorrect bung. The incorrect bung is made of a latex-free isoprene rubber ma"
+      ],
+      [
+        "MS_00187",
+        "Process control",
+        "Surface Defects; Machine and Equipment Failures; Process Defects",
+        "ThermoSuit System Model TSP-50 Pump/Controller may have corrosion on the temperature circuit board which may result in incorrect patient tem"
+      ],
+      [
+        "MS_00189",
+        "Material/Component Contamination",
+        "Material Defects",
+        "ImmuneTech is recalling certain Specimen Collection Kits that contain Triad brand non-sterile alcohol prep pads which have been recalled by "
+      ],
+      [
+        "MS_00245",
+        "Device Design",
+        "Surface Defects",
+        "Crack, Fracture or Detachment: The Transmitter Arm for the Mayfield-compatible Transmitter may become detached from the unit and enter into "
+      ],
+      [
+        "MS_00263",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "Inadequate pouch seal leading to a compromised sterile barrier on products with a shaft length of 325mm."
+      ],
+      [
+        "MS_00287",
+        "Other",
+        "Quality and Compliance Deviations",
+        "A customer complaint received indicated that a Protg stent, PN SERB65-09-30-120 was found in a pouch that was not properly sealed. The Protg"
+      ],
+      [
+        "MS_00291",
+        "Vendor change control",
+        "Surface Defects",
+        "Due to a change in handle material and process, probe handle may crack."
+      ],
+      [
+        "MS_00295",
+        "Nonconforming Material/Component",
+        "Dimensional Defects; Material Defects; Quality and Compliance Deviations",
+        "Length of the cannula hub is longer and may not permit a fit with the Applicator"
+      ],
+      [
+        "MS_00300",
+        "Unknown/Undetermined by firm",
+        "Material Defects",
+        "Reports of vascular graft delamination, which may lead to reduced access flow; cannulation difficulties; bleeding or bruising; and harms rel"
+      ],
+      [
+        "MS_00313",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Potential for product sterility breach due to a compromised or pinched seal defect"
+      ],
+      [
+        "MS_00319",
+        "Device Design",
+        "Surface Defects",
+        "Several reports have been received regarding one model of spring arm (Acrobat 200 series) in combination with surgical light from various Ma"
+      ],
+      [
+        "MS_00350",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "The firm manufactured kits containing a HCH device, manufactured by Vital Signs, that was subsequently recalled because the product may have"
+      ],
+      [
+        "MS_00352",
+        "Nonconforming Material/Component",
+        "Material Defects; Machine and Equipment Failures; Quality and Compliance Deviations",
+        "Reports of non-delivery/ significant under-delivery of fluids when the CADD Medication Cassette Reservoir is not correctly latched to the pu"
+      ],
+      [
+        "MS_00414",
+        "Under Investigation by firm",
+        "Material Defects",
+        "The firm is issuing a voluntary recall due to the potential for pinholes in the packaging. Pinholes are a breach in the sterile barrier and "
+      ],
+      [
+        "MS_00434",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "GE Healthcare has recently become aware of a potential safety issue involving unresponsive buttons on the display of the Engstrm ventilator "
+      ],
+      [
+        "MS_00453",
+        "Process control",
+        "Process Defects",
+        "Some hard shell carry case for LIFEPAK 500 and LIFEPAK CR Plus automated external defibrillators may have blocked pressure vent which may ma"
+      ],
+      [
+        "MS_00464",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "St. Jude Medical is conducting a voluntary recall of SMJ Batch # 4641580 of the Fast-Cath Trio\" Hemostasis Introducer, Catalog number 406308"
+      ],
+      [
+        "MS_00519",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Baxter Healthcare Corporation is issuing a voluntary product recall for all unexpired lots of the 50mm 0.2 Micron Filter (Product Code: H938"
+      ],
+      [
+        "MS_00563",
+        "Nonconforming Material/Component",
+        "Material Defects; Machine and Equipment Failures; Quality and Compliance Deviations",
+        "As a distributor of tubing manufactured by Smooth Bore Plastics, we are initiating a product recall for specific lots of KC 036, KC 060 and "
+      ],
+      [
+        "MS_00579",
+        "Nonconforming Material/Component",
+        "Surface Defects; Material Defects; Quality and Compliance Deviations",
+        "Potential for the inner bit to contain a crack, that may or may not be visible, which may lead to metal fragments entering the surgical site"
+      ],
+      [
+        "MS_00586",
+        "Device Design",
+        "Machine and Equipment Failures",
+        "Tubing packs may contain defective 1/2 inch x 1/2 inch tubing connectors. Leaks at the shank of the connector may result in air aspiration i"
+      ],
+      [
+        "MS_00601",
+        "Mixed-up of materials/components",
+        "Surface Defects; Material Defects",
+        "AAG received a customer complaint that corrosion had been found by a hospitals central sterile service department on the ball joint of an FC"
+      ],
+      [
+        "MS_00604",
+        "Process change control",
+        "Process Defects",
+        "Medical device tubing used for endotracheal airway application may become weakened and rendered ineffective."
+      ],
+      [
+        "MS_00621",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Integra LifeSciences Corporation has determined that there is a possibility that some lots of Licox CMP Brain Tissue Oxygen and Temperature "
+      ],
+      [
+        "MS_00630",
+        "Device Design",
+        "Surface Defects",
+        "During preventative maintenance, a crack was discovered in the lower portion of the old style, non-common arm for the detector assembly, whi"
+      ],
+      [
+        "MS_00634",
+        "Device Design",
+        "Machine and Equipment Failures",
+        "IFU update; in-line valve, with pressure relief seal may leak when used with ventilator; don't use in neonates/infants, with target tidal vo"
+      ],
+      [
+        "MS_00657",
+        "Nonconforming Material/Component",
+        "Surface Defects; Material Defects; Quality and Compliance Deviations",
+        "Pressure sensitive adhesive hooks attached to the sides of the anterior cervical orthosis collar panel can occasionally exhibit poor adhesio"
+      ],
+      [
+        "MS_00669",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Lot B26043FM may include EDTA contamination which introduces potassium while chelating calcium in patient samples, leading to falsely elevat"
+      ],
+      [
+        "MS_00678",
+        "Process control",
+        "Material Defects; Process Defects",
+        "Ultrasound gels and lotions manufactured by Eco-Med Pharmaceutical, Inc. may contain bacterial contamination. On August 18, 2021, FDA publis"
+      ],
+      [
+        "MS_00688",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "The recall was initiated because Beckman Coulter has confirmed customer reports of QC shifts, lot-to-lot variation, and an increase in the p"
+      ],
+      [
+        "MS_00736",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "The surgical suture is non-sterile. Use could compromise the sterile field, increase risk of a surgical site infection, and increase break s"
+      ],
+      [
+        "MS_00762",
+        "Other",
+        "Surface Defects",
+        "Suction canisters may crack during use"
+      ],
+      [
+        "MS_00800",
+        "Environmental control",
+        "Surface Defects",
+        "Medium showed visual turbidity and discoloration, potentially contaminating samples transported for testing."
+      ],
+      [
+        "MS_00818",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Two (2) failures of the spring link components within the articulated arm assembly. The spring links broke during normal assembly process fo"
+      ],
+      [
+        "MS_00872",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "Due to an identified manufacturing defect involving coating material lifting within the catheter's distal inner diameter/lumen."
+      ],
+      [
+        "MS_00893",
+        "Process control",
+        "Process Defects",
+        "Irregular battery disconnection resulted in issues with Mobile Health Button (MHB) Charging."
+      ],
+      [
+        "MS_00895",
+        "Process change control",
+        "Dimensional Defects; Process Defects",
+        "Biopsy Systems have components that are misaligned due to an issue with the manufacturing assembly equipment, which may lead to the needle e"
+      ],
+      [
+        "MS_00901",
+        "Employee error",
+        "Machine and Equipment Failures; Quality and Compliance Deviations",
+        "Users may inadvertently leave a test plug in the inspiratory flow sensor after completing Low P Leak Check on the SCGO (Switched Common Gas "
+      ],
+      [
+        "MS_00906",
+        "Device Design",
+        "Surface Defects",
+        "Drger Medical AG & Co., KGaA informed STERIS Corporation that they received (4) reported international cases where a welded seam at the join"
+      ],
+      [
+        "MS_00918",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "A small number of units in lot number 0006573585 of the Resolute Integrity Zotarolimus-Eluting Coronary Sten System may contain a compliance"
+      ],
+      [
+        "MS_00929",
+        "Process control",
+        "Material Defects; Process Defects",
+        "Ultrasound gels and lotions manufactured by Eco-Med Pharmaceutical, Inc. may contain bacterial contamination."
+      ],
+      [
+        "MS_00931",
+        "Process control",
+        "Process Defects",
+        "The device had an incorrect printed calibration value on the calibration certificate."
+      ],
+      [
+        "MS_00972",
+        "Device Design",
+        "Surface Defects",
+        "Mindray has become aware that the TD60 Display Telemetry Transmitter used with the BeneVision Central Station may crack on the bezel surroun"
+      ],
+      [
+        "MS_00976",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "There is a potential to generate falsely-depressed patient results in the cuvettes adjacent to the detached segment post for any assay run o"
+      ],
+      [
+        "MS_01008",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "The Inserter Inner Shaft would not fit through the Inserter. The inner diameter of the cannulated shaft of the inserter was undersized."
+      ],
+      [
+        "MS_01012",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Exposure to a magnet (typically in a clinic/hospital environment) may cause a magnetic reed switch to become permanently stuck in a closed p"
+      ],
+      [
+        "MS_01019",
+        "Process control",
+        "Process Defects",
+        "Some users of ENVOY 500 AST Reagent Kit, reference 55255, for Envoy 500 systems are observing that Quality Control (QC) fails before the pro"
+      ],
+      [
+        "MS_01031",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "HeartStart XL Defibrillator/Monitor (M4735A) used on a patient when AC power is not in use, with a battery that may fail, the device may shu"
+      ],
+      [
+        "MS_01035",
+        "Process control",
+        "Machine and Equipment Failures; Process Defects",
+        "The cup associated with these lots of product may have a pin-sized hole in the floor of the cup. As a result, there is a potential for affec"
+      ],
+      [
+        "MS_01070",
+        "Process control",
+        "Material Defects; Process Defects",
+        "Firm has received 6 complaints that the Heat Moisture Exchanger (HME) disconnected from the closed respiratory circuit during use. If the HM"
+      ],
+      [
+        "MS_01071",
+        "Under Investigation by firm",
+        "Surface Defects; Material Defects",
+        "Roche has confirmed customer complaints of low quality (QC) recovery and invalid calibrations for the identified products. A discoloration ("
+      ],
+      [
+        "MS_01089",
+        "Process control",
+        "Process Defects",
+        "Smiths Medical became aware that certain Non Flow-Stop CADD(R) Medication Cassette Reservoirs may have been manufactured with an incorrect p"
+      ],
+      [
+        "MS_01095",
+        "Component design/selection",
+        "Surface Defects",
+        "Catheter may crack near the radiopaque marker band at the distal end of the device during use. Cracking of the catheter shaft in this locati"
+      ],
+      [
+        "MS_01114",
+        "Process control",
+        "Surface Defects; Process Defects",
+        "Corrosion could cause performance failures in the product."
+      ],
+      [
+        "MS_01197",
+        "Device Design",
+        "Dimensional Defects",
+        "Failure-- product can kink or ovalize, which may result in difficulty in catheter advancement or delivery of other devices and damage to cat"
+      ],
+      [
+        "MS_01211",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Firm discovered that a deterioration value of approximately 20% was found when the product of this lot was measured. Tosoh AIA confirmed tha"
+      ],
+      [
+        "MS_01227",
+        "Process control",
+        "Machine and Equipment Failures; Process Defects",
+        "Potential for leakage at the catheter hub."
+      ],
+      [
+        "MS_01229",
+        "Packaging change control",
+        "Surface Defects",
+        "Complaints received of rust on the blades of BD Bard-Parker Surgical blades."
+      ],
+      [
+        "MS_01230",
+        "Process control",
+        "Process Defects",
+        "Siemens became aware of a potential issue with the patient table for Ysio Max and Multix Fusion systems. There is an unlikely risk that an i"
+      ],
+      [
+        "MS_01254",
+        "Nonconforming Material/Component",
+        "Dimensional Defects; Material Defects; Quality and Compliance Deviations",
+        "The supplier initiated a recall because affected lots of the micro-introducer have an outer diameter of the dilator hub that is slightly sma"
+      ],
+      [
+        "MS_01257",
+        "Material/Component Contamination",
+        "Material Defects",
+        "Listeria monocytogenes contamination of non-sterile plated media"
+      ],
+      [
+        "MS_01258",
+        "Nonconforming Material/Component",
+        "Dimensional Defects; Material Defects; Quality and Compliance Deviations",
+        "Stryker Orthopaedics has received reports of the thread length protruding past the dome of the acetabular trial or implant for the Trident U"
+      ],
+      [
+        "MS_01272",
+        "Process control",
+        "Process Defects",
+        "Products exceed inaccuracy threshold , with many complaints resulting from inaccurate low results."
+      ],
+      [
+        "MS_01287",
+        "Other",
+        "Material Defects",
+        "All unimplanted CLARION and HiResolution cochlear implants due to the potential presence of moisture in the internal circuitry, which can ca"
+      ],
+      [
+        "MS_01288",
+        "Process control",
+        "Machine and Equipment Failures; Process Defects",
+        "Certain CADD Medication Cassette Reservoirs may exhibit a weakened weld joint between the medication bag and tubing due to a production equi"
+      ],
+      [
+        "MS_01323",
+        "Mixed-up of materials/components",
+        "Material Defects",
+        "The affected lots could have NBF concentrations that are lower or higher than the desired specifications."
+      ],
+      [
+        "MS_01325",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "Siemens has confirmed an increase on absorbance errors when calibrating Dimension Vista Urinary/Cerebrospinal Fluid Protein (U CFP) Flex Rea"
+      ],
+      [
+        "MS_01327",
+        "Process control",
+        "Material Defects; Process Defects",
+        "Manufacturing error resulted in potential contamination of Bi-Directional navigation catheter irrigation path with cellulose fibers that can"
+      ],
+      [
+        "MS_01339",
+        "Process control",
+        "Machine and Equipment Failures; Process Defects",
+        "A limited amount of Carina mobile lifts have been delivered with a too small locking pin. If a locking pin smaller than the correct size is "
+      ],
+      [
+        "MS_01341",
+        "Process control",
+        "Surface Defects; Process Defects",
+        "Over time some systems may experience loss of imaging functionality and/or poor image quality due to potential corrosion of the Image Intens"
+      ],
+      [
+        "MS_01348",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "The recall was initiated because Beckman Coulter has confirmed that the Active Renin IRMA Test Kit may exhibit a decrease in stability of th"
+      ],
+      [
+        "MS_01349",
+        "Unknown/Undetermined by firm",
+        "Dimensional Defects",
+        "NatalCare LX incubators may have a defective base where the weld holding the wheel bushing to the tube is inadequate. There were several com"
+      ],
+      [
+        "MS_01365",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "Philips MRx devices have an EtCO2 module that may contain contamination; this contamination (will/may) cause the device to be unable to disp"
+      ],
+      [
+        "MS_01382",
+        "Other",
+        "Dimensional Defects",
+        "Chemistry analyzers may report Calcium results below the sample's actual concentration. Reported results may be ten to fifteen percent lower"
+      ],
+      [
+        "MS_01386",
+        "Process control",
+        "Process Defects",
+        "Potential for tubing fracture near the tip of the catheter."
+      ],
+      [
+        "MS_01395",
+        "Process control",
+        "Process Defects",
+        "Manual resuscitator circuit flow controller may come apart due to a missing manufacturing step."
+      ],
+      [
+        "MS_01405",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Endologix is notifying physicians of patient tailored surveillance recommendations as well as general warnings/precautions for interventions"
+      ],
+      [
+        "MS_01415",
+        "Other",
+        "Surface Defects; Quality and Compliance Deviations",
+        "Devices for which sterility may be compromised as evidenced by a crack in the package."
+      ],
+      [
+        "MS_01429",
+        "Packaging",
+        "Material Defects; Quality and Compliance Deviations",
+        "Customed products are being recalled because of compromised sterility, not limited to potentially damaged packaging. Serious deficiencies in"
+      ],
+      [
+        "MS_01432",
+        "Process change control",
+        "Dimensional Defects; Process Defects",
+        "Certain NT2000iX RF generators were serviced using a tool that was subsequently found to be out of tolerance and therefore may not have prov"
+      ],
+      [
+        "MS_01433",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Bio-logic System Corp Camera Pole may weaken and detach at the base of the telescoping camera pole during transport causing pole to break at"
+      ],
+      [
+        "MS_01457",
+        "Process control",
+        "Surface Defects; Process Defects",
+        "Reports of discoloration (residue) on the pins of the skin tensioner have been received by several customers. Discoloration due to insuffici"
+      ],
+      [
+        "MS_01463",
+        "Nonconforming Material/Component",
+        "Dimensional Defects; Material Defects; Quality and Compliance Deviations",
+        "CP Medical Inc. is recalling five lots of Monoswift PGCL [poly(glycolide-co-caprolactone)] Absorbable Surgical Suture for failing to meet th"
+      ],
+      [
+        "MS_01480",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The preservative sodium azide used in the Kit Negative Control (part number FCOM175) was at the wrong concentration - the Kit Negative Contr"
+      ],
+      [
+        "MS_01492",
+        "Nonconforming Material/Component",
+        "Surface Defects; Material Defects; Machine and Equipment Failures; Quality and Compliance Deviations",
+        "Wear of the keypad that may lead to damage such as tearing or peeling of the edge of the keypad from the pump."
+      ],
+      [
+        "MS_01502",
+        "Nonconforming Material/Component",
+        "Material Defects; Quality and Compliance Deviations",
+        "The wrong electrical connector pin was attached to the cord during assembly by the manufacturer. this electrical connector is too big to fit"
+      ],
+      [
+        "MS_01518",
+        "Process control",
+        "Dimensional Defects; Process Defects; Quality and Compliance Deviations",
+        "Detachment controller, of an aneurysm embolization system, has an out of specification tunnel opening dimension, which may prevent the impla"
+      ],
+      [
+        "MS_01519",
+        "Component design/selection",
+        "Surface Defects; Machine and Equipment Failures",
+        "The recall was initiated because Beckman Coulter has confirmed that the Modular Chemistry (MC) and Cartridge Chemistry (CC) 100 uL sample sy"
+      ],
+      [
+        "MS_01546",
+        "Process control",
+        "Process Defects; Quality and Compliance Deviations",
+        "Sterility failure found in one of the units in the lot."
+      ],
+      [
+        "MS_01551",
+        "Process control",
+        "Process Defects",
+        "Firm discovered that some of their straight broach handles are experiencing early failure due to a weakened handle locking mechanism (Leaf S"
+      ],
+      [
+        "MS_01555",
+        "Process control",
+        "Surface Defects; Process Defects",
+        "As a result of product complaints, breathing circuits are experiencing discolored fluid which are formed when therapy was being given with s"
+      ],
+      [
+        "MS_01564",
+        "Nonconforming Material/Component",
+        "Dimensional Defects; Material Defects; Quality and Compliance Deviations",
+        "Lines on the screw gauge may not placed on the caddy properly which could result in improper measurement of screws. An incorrect gauge could"
+      ],
+      [
+        "MS_01577",
+        "Process change control",
+        "Process Defects",
+        "Some devices are outside tolerances and showed a maximal deviation of 2 degrees in the orientation between the peek head and titanium base, "
+      ],
+      [
+        "MS_01582",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "A number of Agee WristJack Fracture Reduction Systems have been manufactured with a molded beam slightly larger than optimal. This may resul"
+      ],
+      [
+        "MS_01595",
+        "Nonconforming Material/Component",
+        "Surface Defects; Material Defects; Quality and Compliance Deviations",
+        "Plastic needle tip could possibly crack or separate."
+      ],
+      [
+        "MS_01602",
+        "Nonconforming Material/Component",
+        "Surface Defects; Material Defects; Quality and Compliance Deviations",
+        "One material batch used for production of the affected parts of the Synthes Material Mix were mixed in with an incorrect material with a low"
+      ],
+      [
+        "MS_01608",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "The subject product measures 4.0mm in diameter instead of 3.5mm."
+      ],
+      [
+        "MS_01611",
+        "Other",
+        "Surface Defects; Dimensional Defects; Quality and Compliance Deviations",
+        "A complaint was received regarding a BD blood collection set where the blister was noticeably warped. The seal width was below minimum speci"
+      ],
+      [
+        "MS_01614",
+        "Packaging change control",
+        "Quality and Compliance Deviations",
+        "Potential for needle protector to become fully dislodge exposing infusion needle which could result in needle stick."
+      ],
+      [
+        "MS_01641",
+        "Other",
+        "Quality and Compliance Deviations",
+        "package sealing defect - product may not be sterile"
+      ],
+      [
+        "MS_01675",
+        "Other",
+        "Surface Defects",
+        "Rotor may crack and separate causing device to fail. A failed rotor not successfully contained may seriously injure the laboratory worker."
+      ],
+      [
+        "MS_01699",
+        "Other",
+        "Material Defects",
+        "Mouse anti-TTF-1 had become contaminated by immunoglobulins from mouse serum that was co-eluted during purification leading to false reading"
+      ],
+      [
+        "MS_01707",
+        "Process design",
+        "Machine and Equipment Failures; Process Defects",
+        "The primary packaging of these products may show leaks in individual cases. As a consequence, the liquid may escape inadvertently and direct"
+      ],
+      [
+        "MS_01732",
+        "Device Design",
+        "Material Defects; Machine and Equipment Failures",
+        "There is a potential for blood backfill leakage and foreign material."
+      ],
+      [
+        "MS_01753",
+        "Process control",
+        "Process Defects",
+        "A previous recall related to reports of calibration failure and late retention times using Elution Buffer led to an examination of other buf"
+      ],
+      [
+        "MS_01814",
+        "Packaging change control",
+        "Surface Defects; Quality and Compliance Deviations",
+        "A weakness in the plastic packaging tray could cause the tray to crack; compromising product sterility."
+      ],
+      [
+        "MS_01828",
+        "Package design/selection",
+        "Quality and Compliance Deviations",
+        "Sterility of device may be compromised due to breach in sterile barrier."
+      ],
+      [
+        "MS_01834",
+        "Packaging",
+        "Material Defects; Quality and Compliance Deviations",
+        "Customed products are being recalled because of compromised sterility, not limited to potentially damaged packaging. Serious deficiencies in"
+      ],
+      [
+        "MS_01840",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The packaging may be compromised such that sterility of the hoods cannot be guaranteed."
+      ],
+      [
+        "MS_01843",
+        "Nonconforming Material/Component",
+        "Material Defects; Machine and Equipment Failures; Process Defects; Quality and Compliance Deviations",
+        "It was discovered that the silicone potting failed to properly cure after undergoing the prescribed curing possess. The potting material is "
+      ],
+      [
+        "MS_01854",
+        "Process change control",
+        "Process Defects",
+        "incorrect default configuration settings, insufficient battery power as the user may not be alerted that no battery is installed or that a l"
+      ],
+      [
+        "MS_01859",
+        "Material/Component Contamination",
+        "Surface Defects; Material Defects",
+        "Ivoclar Vivadent, Inc. is recalling a lot of ExciTE F DSC Dental Adhesive found to produce a blue green discoloration when used in combinati"
+      ],
+      [
+        "MS_01860",
+        "Nonconforming Material/Component",
+        "Surface Defects; Material Defects; Quality and Compliance Deviations",
+        "Reports of the Vacuette QuickShield Safety Holders breaking during use due to a crack at the holder hub."
+      ],
+      [
+        "MS_01865",
+        "Other",
+        "Surface Defects",
+        "The Tear-Away introducer sheath in the Disposable Tear-Away Vascular Introducer kits may exhibit cracked hubs/handles and/or improper peelin"
+      ],
+      [
+        "MS_01879",
+        "Other",
+        "Surface Defects",
+        "The Y-luer connection may crack during normal product use."
+      ],
+      [
+        "MS_01891",
+        "Component change control",
+        "Surface Defects",
+        "The brake cams may crack or develop excessive wear, resulting in the brakes not locking the wheels, or the stretcher not being locked firmly"
+      ],
+      [
+        "MS_01898",
+        "Other",
+        "Surface Defects",
+        "The massager may develop a crack in the cord insulation where it exits out of the strain relief. A crack in the insulation may expose live c"
+      ],
+      [
+        "MS_01906",
+        "Other",
+        "Surface Defects; Dimensional Defects; Machine and Equipment Failures",
+        "Reduced plastic thickness of lubricant/diffuser cartidge can crack under pressure causing leakage of lubricant as visible mist (appearance o"
+      ],
+      [
+        "MS_01915",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "THERE WERE INCONSISTENCIES NOTICED ON THE INSULATION OVERLAP. THE ELECTRODE HAS A LARGE DIAMETER SHAFT THAT TRANSITIONS TO A SMALLER DIAMETE"
+      ],
+      [
+        "MS_01929",
+        "Under Investigation by firm",
+        "Material Defects",
+        "Due to a potential manufacturing issue (cross contamination), composite is non-homogeneous."
+      ],
+      [
+        "MS_01936",
+        "Material/Component Contamination",
+        "Material Defects",
+        "During production, excess metal (aluminum) debris was found stuck to the cling plastic that covers the device's pole assembly. The metallic "
+      ],
+      [
+        "MS_01947",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "The company has determined the sterility cannot be assured for the affected lot."
+      ],
+      [
+        "MS_01962",
+        "Process change control",
+        "Process Defects",
+        "Firm became aware that some products within the specified lot may not have been sealed appropriately, thus compromising the sterile barrier."
+      ],
+      [
+        "MS_01969",
+        "Process design",
+        "Dimensional Defects; Process Defects",
+        "Siemens Healthcare Diagnostics has determined that Dimension Vista\u00ae Mass CKMB Isoenzyme Calibrator (MMB CAL) shows drift during routine stab"
+      ],
+      [
+        "MS_01977",
+        "Device Design",
+        "Surface Defects",
+        "Wheel spoke may crack causing the wheel to separate from the axle may result in patient injuries, including bruising and lacerations requiri"
+      ],
+      [
+        "MS_02000",
+        "Material/Component Contamination",
+        "Material Defects",
+        "The bulk product used in the recalling firm's repackaged finished product was recalled due to bacterial contamination."
+      ],
+      [
+        "MS_02015",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Component spring or nut may loosen, detach, and fall into chest of patient during surgical procedure."
+      ]
+    ],
+    "Regulatory / Documentation Issue": [
+      [
+        "MS_00023",
+        "Labeling design",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "The labeling is missing the size/diameter information."
+      ],
+      [
+        "MS_00037",
+        "Error in labeling",
+        "Quality and Compliance Deviations",
+        "MAQUET has identified a potential issue with the ULTIMA OPCAB (part numbers OM-2003S & OM-2001D). Labeling for the 2 blade lots had been inc"
+      ],
+      [
+        "MS_00106",
+        "Other",
+        "Dimensional Defects",
+        "A specific lot of leads are labeled incorrectly. The leads are 45 cm in length and labeled as 52 cm lead length."
+      ],
+      [
+        "MS_00136",
+        "Other",
+        "Dimensional Defects",
+        "The dispenser box was mislabeled with the wrong length and the wrong wire gauge."
+      ],
+      [
+        "MS_00140",
+        "Error in labeling",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "Due to a labeling error related to the conversion of the inner diameter of the catheter from inches to millimeters. The English dimension is"
+      ],
+      [
+        "MS_00147",
+        "Other",
+        "Dimensional Defects",
+        "The length of the shaft is incorrectly stated as 7 mm, instead of the correct 17 mm, on the outer packaging, although the tray label is corr"
+      ],
+      [
+        "MS_00150",
+        "No Marketing Application",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "Distribution of COVID-19 Ag Rapid Test kits in the U.S. without an Emergency Use Authorization, or a Pre-Market Approval or Clearance."
+      ],
+      [
+        "MS_00159",
+        "Error in labeling",
+        "Quality and Compliance Deviations",
+        "On December 13, 2012, King Systems initiated a voluntary recall of one (1) case(s) (5) individual products) from one (1) lot [(IV1V3) 62 cas"
+      ],
+      [
+        "MS_00160",
+        "Other",
+        "Quality and Compliance Deviations",
+        "A minimum source-skin-distance of less than 30 cm and not identifying the tube manufacturer on the tube housing label resulted in the SP-HF-"
+      ],
+      [
+        "MS_00208",
+        "Packaging process control",
+        "Dimensional Defects; Process Defects",
+        "Product in the foil package for VICRYL V960 may not match the foil label and sales unit carton. The correct VICRYL suture is size 10-0, 4 in"
+      ],
+      [
+        "MS_00246",
+        "Error in labeling",
+        "Material Defects; Quality and Compliance Deviations",
+        "The \"Nominal Chemical Composition\" section of the label incorrectly lists 5.62g/L KCL (potassium chloride). 5.62g/L actually corresponds to "
+      ],
+      [
+        "MS_00277",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Instructions for use contained incorrect sensor reference."
+      ],
+      [
+        "MS_00317",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "The potential for the devices to be mislabeled with the incorrect length."
+      ],
+      [
+        "MS_00339",
+        "Labeling False and Misleading",
+        "Quality and Compliance Deviations",
+        "Diagnostic test kit for Helicobacter pylori was distributed for adult and pediatric use, but was not approved for pediatric use."
+      ],
+      [
+        "MS_00355",
+        "Labeling mix-ups",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "The conduit length and branch length of a SG Pulmonary Hemi-Artery were switched on the product labeling. The graft labeling indicates the c"
+      ],
+      [
+        "MS_00403",
+        "Labeling mix-ups",
+        "Quality and Compliance Deviations",
+        "Post-operative kits 57 mm may contain 70 mm pouches."
+      ],
+      [
+        "MS_00433",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The end label on the outer box was mislabeled on 9 of a 10 unit lot. The end label says ''22 mm'' and the implants are actually ''20 mm''. T"
+      ],
+      [
+        "MS_00588",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "The outer label does not match the device inside the package. The affected lot of EVOLVE Proline Stem 7.5mm +2 contains a size 9.5mm +4 stem"
+      ],
+      [
+        "MS_00625",
+        "Mixed-up of materials/components",
+        "Dimensional Defects; Material Defects; Quality and Compliance Deviations",
+        "There is a potential that the length of bone screws identified on labeling may not correspond to the actual length of the screw included."
+      ],
+      [
+        "MS_00662",
+        "Labeling design",
+        "Quality and Compliance Deviations",
+        "Distal end of tactile probe may break off during use."
+      ],
+      [
+        "MS_00772",
+        "Labeling mix-ups",
+        "Quality and Compliance Deviations",
+        "The firm initiated the product recall because labeling on some of the intermediate boxes of catheters identify the contents to be M16C, a co"
+      ],
+      [
+        "MS_00784",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Product may not meet the established stability specification before the end of labeled expiry date."
+      ],
+      [
+        "MS_00817",
+        "Labeling Change Control",
+        "Quality and Compliance Deviations",
+        "No antibacterial bandages were packed in boxes labeled as antibacterial."
+      ],
+      [
+        "MS_00832",
+        "Labeling Change Control",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "Dilation catheter packaged with the wrong size balloon. The labeling states that the balloon size is 6mm x 40mm, however included is a 5mm x"
+      ],
+      [
+        "MS_00837",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "There was a label mix-up between two model numbers resulting in the incorrect guidewire being contained in the kits for both model numbers."
+      ],
+      [
+        "MS_00861",
+        "Labeling Change Control",
+        "Quality and Compliance Deviations",
+        "Some of the labels are glossy, resulting in the bar code being difficult to read by the bar code reader."
+      ],
+      [
+        "MS_00905",
+        "Process control",
+        "Process Defects; Quality and Compliance Deviations",
+        "The correct individual insulin syringe labeling size and guage may be different than what is on the incorrectly labeled shelf box ."
+      ],
+      [
+        "MS_00909",
+        "Labeling mix-ups",
+        "Quality and Compliance Deviations",
+        "Stryker Orthopaedics became aware that a box labeled as Duracon Total Knee Distal Femoral Locking Screws for 5 mm spacer, may actually conta"
+      ],
+      [
+        "MS_00917",
+        "Packaging process control",
+        "Dimensional Defects; Process Defects",
+        "Arrow AGB+ Multi-Lumen CVC Kit - lidstock incorrectly states within CDC-45703-1A a catheter 20cm in length. The banner card correctly states"
+      ],
+      [
+        "MS_00936",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Mislabeled as to size; 1.55 mm pins are labeled as 2mm."
+      ],
+      [
+        "MS_00956",
+        "Packaging process control",
+        "Dimensional Defects; Process Defects",
+        "Incorrect Guidewire: Product may incorrectly contain a 135 cm length Transend-18 guidewire instead of the kit labeled 165 cm length Transend"
+      ],
+      [
+        "MS_00958",
+        "Error in labeling",
+        "Quality and Compliance Deviations",
+        "On 09/18/2011, Biomet Microfixation, Jacksonville, FL, recalled their SP-2411, Rubber Band, Lot 307850 because it was labeled and sold as \"L"
+      ],
+      [
+        "MS_00983",
+        "Process control",
+        "Process Defects",
+        "Device label display an incorrect expiration date, extends the shelf life of the product. Affected product distributed in the United States "
+      ],
+      [
+        "MS_01013",
+        "Labeling Change Control",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "Zimmer Dental is recalling Tapered Screw-Vent Implants because the incorrect diameter size was printed on the inner vial."
+      ],
+      [
+        "MS_01049",
+        "Labeling Change Control",
+        "Quality and Compliance Deviations",
+        "A&D may have shipped blood pressure monitors that were not labeled for use with small cuff."
+      ],
+      [
+        "MS_01058",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "Due to incorrect expiration date on product manufactured between September 2016 to March 2023. Products are labeled with a 10 year shelf lif"
+      ],
+      [
+        "MS_01196",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The product insert for the test kits is incorrect with regard to the acceptable storage temperature for the Agarose IEF gel component. The k"
+      ],
+      [
+        "MS_01209",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Product is mislabeled as a Mushroom Cap Vacuum but actually contains a Bell Style Assisted Delivery System"
+      ],
+      [
+        "MS_01249",
+        "Labeling design",
+        "Material Defects; Quality and Compliance Deviations",
+        "Reprocessing instructions provided in LSTPI-B specify a sterilization dry time of 30 minutes for the trays sterilized in blue wrap. When blu"
+      ],
+      [
+        "MS_01255",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "This recall has been initiated due to reports that the product code and product name were incorrectly listed on the lidstock of affected kit"
+      ],
+      [
+        "MS_01279",
+        "Labeling design",
+        "Quality and Compliance Deviations",
+        "A post market safety review following several customer complaints indicated additional clarification was necessary in the Midfoot Fusion Bol"
+      ],
+      [
+        "MS_01317",
+        "Packaging process control",
+        "Process Defects",
+        "The carton label may not reflect the correct size of the acetabular cup."
+      ],
+      [
+        "MS_01453",
+        "Labeling mix-ups",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "The packaging of 4.5 mm diameter MaxAn screws identifies/labels the screws as 4.0 mm diameter screws."
+      ],
+      [
+        "MS_01456",
+        "Employee error",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "Stent length on the label may not match the length of the stent itself."
+      ],
+      [
+        "MS_01469",
+        "Labeling design",
+        "Quality and Compliance Deviations",
+        "Pressure (from recapped tubes) or vacuum (from under-filled short-draw tubes) will cause inaccurate results if not properly vented."
+      ],
+      [
+        "MS_01508",
+        "Labeling design",
+        "Quality and Compliance Deviations",
+        "Synthes is initiating a Medical Device Labeling Correction following a detailed review of the current labeling in response to reported compl"
+      ],
+      [
+        "MS_01565",
+        "Radiation Control for Health and Safety Act",
+        "Quality and Compliance Deviations",
+        "It was discovered that the operator console did not have a label affixed in accordance with 21CFR 1010.2 indicating certification to applica"
+      ],
+      [
+        "MS_01680",
+        "PMA",
+        "Quality and Compliance Deviations",
+        "Marketed a regulated product without a 510(k)."
+      ],
+      [
+        "MS_01720",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "The pediatric tracheal tubes used in these kits were manufactured with an internal diameter smaller than indicated in the label, which could"
+      ],
+      [
+        "MS_01723",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "Stryker Neurovascular has observed that certain lots of Guider Softip XF Guide Catheters appear to have the incorrect tip curve shape. The i"
+      ],
+      [
+        "MS_01784",
+        "Mixed-up of materials/components",
+        "Dimensional Defects; Material Defects",
+        "Stryker Orthopaedics received a report indicating some of the Nail Insertion Sleeves had a different inner diameter than described on the pa"
+      ],
+      [
+        "MS_01802",
+        "Labeling design",
+        "Quality and Compliance Deviations",
+        "Merit Medical Systems, Inc. announces a voluntary field action for Merit Inflation Syring Kit due to unit labels missing required device lab"
+      ],
+      [
+        "MS_01804",
+        "Process control",
+        "Dimensional Defects; Process Defects",
+        "Two reports have been received on the 6F launcher Guide Catheter lot (Model Number LA6JR40K; lot No 0007244836} for incorrect usable length "
+      ],
+      [
+        "MS_01867",
+        "Packaging process control",
+        "Dimensional Defects; Process Defects",
+        "Mislabeled: One lot of screws (05x70mm) is labeled as containing 70mm, but may actually contain 75mm length screws."
+      ],
+      [
+        "MS_01928",
+        "Employee error",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "The product labels (pouch and carton) for products contain an incorrect value in millimeters (0.036mm) for the Guidewire Outer Diameter dime"
+      ],
+      [
+        "MS_01988",
+        "Environmental control",
+        "Quality and Compliance Deviations",
+        "Dental implants were imported under temperature and storage conditions that do not comply with the instructions for use and product labeling"
+      ]
+    ],
+    "Unknown / Ambiguous": [
+      [
+        "MS_00031",
+        "Other",
+        "Dimensional Defects",
+        "Firm received complaints of tingling or static shock sensation to end users caused by forcing the output connector into its receptacle misal"
+      ],
+      [
+        "MS_00059",
+        "Environmental control",
+        "Surface Defects",
+        "Firm received sporadic reports of discoloration on certain lots of the product, which has been identified as common mold."
+      ],
+      [
+        "MS_00099",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "Potential for invalid calibration curve or negative mean bias of up to 47% with patient samples."
+      ],
+      [
+        "MS_00130",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "Positive bias across the Analytical Measurement Range of the TNIH assay compared to an unaffected control lot. The average bias observed for"
+      ],
+      [
+        "MS_00143",
+        "Other",
+        "Dimensional Defects",
+        "High potassium content in the affected lots results in the potential for low potassium recovery for Dilution Check, QC and patient samples w"
+      ],
+      [
+        "MS_00161",
+        "Radiation Control for Health and Safety Act",
+        "Quality and Compliance Deviations",
+        "RAPTAR units are capable of being field modified to enable the use of the higher power visible and IR laser pointers and the IR Illuminator."
+      ],
+      [
+        "MS_00172",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "One box containing five catheters did not complete the sterilization process prior to distribution."
+      ],
+      [
+        "MS_00268",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "The Equinoxe Reverse Drill Bit Kits may contain two 2mm diameter drill bits instead of one 2mm diameter drill bit and one 3.2mm diameter dri"
+      ],
+      [
+        "MS_00321",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Device has incorrect notation associated with therapeutic drug monitoring assays."
+      ],
+      [
+        "MS_00366",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The patient pendant cord represents a potential trip hazard for the patient or the caregiver."
+      ],
+      [
+        "MS_00371",
+        "Equipment maintenance",
+        "Dimensional Defects",
+        "The torque wrench used to tighten system bolts during installation was found to be out of tolerance"
+      ],
+      [
+        "MS_00398",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Changes to the printer default settings made by users/operators cause printed data to be truncated and misidentified."
+      ],
+      [
+        "MS_00421",
+        "Employee error",
+        "Machine and Equipment Failures; Quality and Compliance Deviations",
+        "The 8 Fr. Bardex All-Silicone Foley Catheter with 3cc balloon had an incorrect inflation volume (10 ml instead of 5 ml) printed on the valve"
+      ],
+      [
+        "MS_00432",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "Siemens Healthcare Diagnostics determined that the Dimension Vista Calcium (CA) Flex reagent cartridge lot # 16060BB may produce erroneously"
+      ],
+      [
+        "MS_00478",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "Device may intermittently fail to produce audio. Turning the unit off and on does not resolve the issue; disconnecting and reconnecting to A"
+      ],
+      [
+        "MS_00508",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The control box used in the actuator systems appears to have a potential to become stuck in one position resulting a non-functioning bed."
+      ],
+      [
+        "MS_00526",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Incorrect results, without a data flag, reported if one of the other reagent containers becomes depleted before the R1 reagent is depleted."
+      ],
+      [
+        "MS_00566",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "GE Healthcare has become aware of a potential safety issue involving missing screws used for mounting the overhead Video Monitor to the tray"
+      ],
+      [
+        "MS_00602",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Assay may give elevated patients results."
+      ],
+      [
+        "MS_00617",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Sekisuki Diagnostics has issued a Product Correction for certain lot numbers of the OSOM C. difficile Toxin A/B Test Kit, because it has bee"
+      ],
+      [
+        "MS_00642",
+        "Other",
+        "Quality and Compliance Deviations",
+        "GE Healthcare received reports of intermittent low ejection fraction (EF) results for MUGA (multi-gated acquisitions) studies on Millennium "
+      ],
+      [
+        "MS_00697",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "The device staples may not properly form upon application preventing adequate hemostasis. Use of a product with this assembly error may resu"
+      ],
+      [
+        "MS_00719",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Device can generate overestimated platelet results."
+      ],
+      [
+        "MS_00732",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Peritoneal Dialysis Transfer Set may have occluded pathway"
+      ],
+      [
+        "MS_00754",
+        "Other",
+        "Surface Defects",
+        "Ni-Cr Plated 1100 Series Retractors with a chromium finish were replaced by Retractors with a hard-anodized finish after complaints of peeli"
+      ],
+      [
+        "MS_00790",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "Medtronic has determined that some catheters have a slightly higher diameter stylette causing removal difficulties."
+      ],
+      [
+        "MS_00802",
+        "Other",
+        "Quality and Compliance Deviations",
+        "When a patient is selected in the patient list and examination tab pressed with background query running at the same time, the wrong patient"
+      ],
+      [
+        "MS_00813",
+        "Other",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "The torque value of the device may increase over time. The increase could exceed the tolerance specification."
+      ],
+      [
+        "MS_00852",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Inadequate trocar tip assembly that might yeild parts to patients."
+      ],
+      [
+        "MS_00892",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Upon evaluation, the firm found that the fatigue strength of these nails was below the required value as specified in the design specificati"
+      ],
+      [
+        "MS_00896",
+        "Under Investigation by firm",
+        "Surface Defects",
+        "Potential discoloration of the DuraPrep solution from unintended exposure to the sterilant during sterilization performed by the supplier."
+      ],
+      [
+        "MS_00910",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "The latex free labor & delivery packs contain a latex Nuk pacifier. The pacifier is packaged separately and offers no risk of exposure of la"
+      ],
+      [
+        "MS_00932",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Data from internal testing indicates that the Nichols Advantage Invasive Trophoblast Antigen Assay Cartridges (ITA)(Lot No 62-500261) and Hy"
+      ],
+      [
+        "MS_00996",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Product intended for distribution outside USA was distributed without premarket notification requirements being met."
+      ],
+      [
+        "MS_01139",
+        "Under Investigation by firm",
+        "Quality and Compliance Deviations",
+        "The high control for the kit is recovering low and may be out of range for assigned values."
+      ],
+      [
+        "MS_01151",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "The Swish Duo-Grip Healing Collar part number 9048-13H (4.8mm) package contained a 9037-13H (3.7 mm) component."
+      ],
+      [
+        "MS_01162",
+        "Other",
+        "Quality and Compliance Deviations",
+        "A potential anomaly was identified on the CT subsytem, which could result in the radiation dose being different than the calculated dose rep"
+      ],
+      [
+        "MS_01241",
+        "Unknown/Undetermined by firm",
+        "Quality and Compliance Deviations",
+        "A failure of a specific component may prevent the ventilators from operating on AC power or transitioning back to AC power when operating on"
+      ],
+      [
+        "MS_01303",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Tibial punches were not manufactured to specification and could break at the tip during use."
+      ],
+      [
+        "MS_01373",
+        "Other",
+        "Quality and Compliance Deviations",
+        "possible movement of table tilt and table longitudinal"
+      ],
+      [
+        "MS_01422",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The product does not demonstrate the expected prolonged thrombin times for specimens obtained from patients recieving heparin"
+      ],
+      [
+        "MS_01424",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Stryker was made aware that the short arm of the bone inserter may fracture during use and potentially result in an adverse health consequen"
+      ],
+      [
+        "MS_01450",
+        "Employee error",
+        "Machine and Equipment Failures; Quality and Compliance Deviations",
+        "GE Healthcare has recently become aware of a potential safety issue involving the spotfilm device power assist handle. There is a potential "
+      ],
+      [
+        "MS_01500",
+        "Other",
+        "Surface Defects",
+        "During use an unexpected flaking of the inner surface coating (blood contact) that has the potential for risk of embolism."
+      ],
+      [
+        "MS_01512",
+        "Other",
+        "Dimensional Defects",
+        "Clamp can cause misaligned seating of heater block resulting in inaccurate dispension of MEIA Wash Buffer or MUP into the reaction cell. Cau"
+      ],
+      [
+        "MS_01520",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The 400cc, 460cc, 500cc and 560cc sizes of the McGhan Style 40 Silicone-filled Breast Implants were manufactured using one size smaller shel"
+      ],
+      [
+        "MS_01578",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "Dimension Vista High Density Lipoprotein Cholesterol (HDLC) Potential for Erroneous Result. If an HDLC QC or patient result is obtained with"
+      ],
+      [
+        "MS_01625",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The pressure indicated may be inaccurate, and this inaccuracy may be not detectable by the user."
+      ],
+      [
+        "MS_01644",
+        "Other",
+        "Dimensional Defects",
+        "Screw may be incorrectly etched as to length."
+      ],
+      [
+        "MS_01673",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "The device has an offset in the design that results in a reading approximately 3.2mm shorter than the actual length of the bone hole."
+      ],
+      [
+        "MS_01745",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Invuity is notifying customers to return all obsolete BriteField Illuminated Suction Devices from the field. It has not been distributed sin"
+      ],
+      [
+        "MS_01832",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "The incorrect device was packaged in the vial."
+      ],
+      [
+        "MS_01838",
+        "Employee error",
+        "Quality and Compliance Deviations",
+        "Drill Pin (drill bit) is not compatible with the Drill Template included in the kit due to a packaging error, result in a surgical delay and"
+      ],
+      [
+        "MS_01849",
+        "Employee error",
+        "Dimensional Defects; Quality and Compliance Deviations",
+        "Alphatec discovered that the lot of bolt caddies had the incorrect bolt length laser etched on one side of the caddy. The actual ROC bolts t"
+      ],
+      [
+        "MS_01861",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Plates manufactured without vancomycin. Possibility for false resistant results."
+      ],
+      [
+        "MS_01862",
+        "Other",
+        "Quality and Compliance Deviations",
+        "The data in the National Joint Registry of England, Wales and Northern Ireland (NJREWNI) and Australian Orthopaedic Association National Joi"
+      ],
+      [
+        "MS_01955",
+        "Vendor change control",
+        "Quality and Compliance Deviations",
+        "Elevated inspired CO2 levels related to the use of the Datex-Ohmeda GE Healthcare Disposable Multi Absorber Canister with the EZchange Modul"
+      ],
+      [
+        "MS_01980",
+        "Software Manufacturing/Software Deployment",
+        "Quality and Compliance Deviations",
+        "Ortho Clinical Diagnostics identified a potential for biased results to be generated when using VITROS PHYT Slides, Lot 2613-0150-4913. Some"
+      ]
+    ],
+    "Design Defect": [
+      [
+        "MS_00036",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "The device may exhibit premature battery depletion."
+      ],
+      [
+        "MS_00112",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Bard Peripheral Vascular is recalling specific lots of Bard Lifestent Solo Vascular Stent because they have determined a higher incidence ra"
+      ],
+      [
+        "MS_00139",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Nemschoff Chairs, Inc. is recalling various model of the Serenity Treatment Chair because of potential elevated temperatures in the seat and"
+      ],
+      [
+        "MS_00269",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Method is susceptible to positive interference from endogenous ALT in patient samples."
+      ],
+      [
+        "MS_00298",
+        "Package design/selection",
+        "Surface Defects",
+        "Potential risk associated with corrosion demonstrated on the distraction screw surface."
+      ],
+      [
+        "MS_00393",
+        "Component design/selection",
+        "Quality and Compliance Deviations",
+        "During internal cycle testing of A-Series lifts Handicare has found that the A-Series lift strap for lifts manufactured between April 25, 20"
+      ],
+      [
+        "MS_00440",
+        "Device Design",
+        "Dimensional Defects",
+        "In March, Siemens Healthcare Diagnostics issued an Urgent Medical Device Correction for decreased recovery of patient samples with the Dimen"
+      ],
+      [
+        "MS_00473",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Panoramic Corporation is performing a voluntary Medical Device Correction on certain PC-1000 X-ray systems due to the potential for a safety"
+      ],
+      [
+        "MS_00501",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "The FDA sent a letter to Baxter on April 30, 2010, ordering the company to recall and destroy all models of its Colleague Volumetric Infusio"
+      ],
+      [
+        "MS_00553",
+        "Device Design",
+        "Dimensional Defects",
+        "Hex of the BellaTek Encode Definitive Abutments was misaligned by 30 degrees during manufacturing as compared with the provided patient scan"
+      ],
+      [
+        "MS_00572",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Two of the Implant Driver Assembly tips were reported to break during surgery."
+      ],
+      [
+        "MS_00595",
+        "Component design/selection",
+        "Dimensional Defects",
+        "These catheters may have the following deficiencies: 1) barium sulfate omission, and 2) actual catheter tip length is one centimeter shorter"
+      ],
+      [
+        "MS_00623",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Tip of PathFinder surgical instrument broke during procedure."
+      ],
+      [
+        "MS_00753",
+        "Component design/selection",
+        "Quality and Compliance Deviations",
+        "Cochlear implant may shut down and cease to function."
+      ],
+      [
+        "MS_00799",
+        "Component design/selection",
+        "Quality and Compliance Deviations",
+        "Docking screw/nut failure, which may result in a treatment head dropping, potentially impacting the patient."
+      ],
+      [
+        "MS_00831",
+        "Process design",
+        "Dimensional Defects; Process Defects",
+        "During a bolus tracking procedure, no images were generated when the scan was completed, and the raw data file was not available for offline"
+      ],
+      [
+        "MS_00842",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Accutron is recalling the Flowmeter (Analgesia Gas Machine) because when it flows Nitrous Gas without Oxygen gas being turned on, it functio"
+      ],
+      [
+        "MS_00937",
+        "Process design",
+        "Dimensional Defects; Process Defects",
+        "Incorrect dimension on four liners was detected"
+      ],
+      [
+        "MS_00979",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "When the outer catheter is either coiled or in a contorted configuration outside of the endoscope and the patient, and excessive force is ap"
+      ],
+      [
+        "MS_00980",
+        "Device Design",
+        "Dimensional Defects",
+        "During final testing of the Draeger Fabius GS Premium, Fabius OS, and Fabius Tiro anesthesia machines, some units did not pass the high volt"
+      ],
+      [
+        "MS_01125",
+        "Component design/selection",
+        "Material Defects; Machine and Equipment Failures",
+        "Foreign material found within the driveline connector of the HVAD Pump that could cause increased impedance resulting in electrical faults."
+      ],
+      [
+        "MS_01146",
+        "Device Design",
+        "Dimensional Defects",
+        "Flow diverter may have a manufacturing issue related to the tantalum length and/or tantalum attachment pattern, which may lead the device to"
+      ],
+      [
+        "MS_01237",
+        "Device Design",
+        "Dimensional Defects",
+        "Diameter mismatch between coaxial and biopsy needle (cutting cannula) in disposable core biopsy instrument kits, where the coaxial cannula i"
+      ],
+      [
+        "MS_01281",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "There is a potential for false positive results."
+      ],
+      [
+        "MS_01347",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "The ABL90 FLEX can aspirate Cal 2 solution instead of rinse solution, when the following take place: The analyzer is in ready mode Operator "
+      ],
+      [
+        "MS_01491",
+        "Device Design",
+        "Surface Defects",
+        "Due to potential corrosion issues associated with the Backup Battery cable connector that may cause a Backup Battery Fault Alarm."
+      ],
+      [
+        "MS_01507",
+        "Device Design",
+        "Surface Defects",
+        "Angled Insert Impactor may scratch Tibial Insert on the articulating surface, causing increased wear at the damaged site."
+      ],
+      [
+        "MS_01533",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "There is a potential failure of the top plate assembly, which is the component that connects the seating system of the wheelchair to the bas"
+      ],
+      [
+        "MS_01538",
+        "Device Design",
+        "Dimensional Defects",
+        "Cables fail to provide adequate transmission. MAKO Surgical Corporation is recalling 200996 Cable Assembly, Hybrid Extended Length; 200997 C"
+      ],
+      [
+        "MS_01560",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "The BIOS battery may deplete faster than initially anticipated during the design phase. When the battery is depleted, the start-up process o"
+      ],
+      [
+        "MS_01646",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "There is a risk that defibrillation electrodes model DF29N will be connected with the defibrillator Welch Allyn AED 10 only with delay or no"
+      ],
+      [
+        "MS_01682",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Device vented gas below the stated pressure."
+      ],
+      [
+        "MS_01824",
+        "Component design/selection",
+        "Dimensional Defects",
+        "The ratchet and pawl had an out of tolerance geometry which exhibited as the left bobbin would not lock."
+      ],
+      [
+        "MS_01837",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Image disappeared from the cardiac ultrasound system when the CARTO 3 EP Navigation System needed restarting while the patient was experienc"
+      ],
+      [
+        "MS_01897",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "The recall was initiated because Beckman Coulter has confirmed that the Coulter PrepPlus may experience intermittant reagent level sense fai"
+      ],
+      [
+        "MS_01944",
+        "Component design/selection",
+        "Quality and Compliance Deviations",
+        "Fire/Shock hazard-- A component used in the device may cause sparks/flashes and poses a fire and shock hazard."
+      ],
+      [
+        "MS_01972",
+        "Device Design",
+        "Dimensional Defects",
+        "Due to the holes not being bored to the specific diameter, the locking pins are unable to engage under a load."
+      ],
+      [
+        "MS_02010",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "Reports of pressure relief manifold venting gas below the standard pressure."
+      ]
+    ],
+    "Software Defect": [
+      [
+        "MS_00067",
+        "Radiation Control for Health and Safety Act",
+        "Quality and Compliance Deviations",
+        "If two specific operations are performed in multi-phase helical scanning, the acquired raw data may not be saved."
+      ],
+      [
+        "MS_00113",
+        "Other",
+        "Quality and Compliance Deviations",
+        "A software anomaly exists in the Centricity Universal Viewer study management feature in which study changes are not propagated to either th"
+      ],
+      [
+        "MS_00266",
+        "Software design (manufacturing process)",
+        "Process Defects",
+        "An investigation was initiated based on a report from the field in which an Intensive Follow-up Indicator (IFI) message was unexpectedly rec"
+      ],
+      [
+        "MS_00363",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Final software load did not occur prior to shipment of select programmers."
+      ],
+      [
+        "MS_00482",
+        "Under Investigation by firm",
+        "Dimensional Defects",
+        "Software issues may affect the safety and performance of Spectral CT system(s). The issues may result in image artifacts, wrong slice thickn"
+      ],
+      [
+        "MS_00494",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Terumo Cardiovascular Systems (Terumo CVS) has received complaints of the CDI System 500 monitor displaying the H/S DISCONNECT AT CUVETTE er"
+      ],
+      [
+        "MS_00597",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "It was found that if specific operations are performed in multi-phase helical scanning, the acquired raw data may not be saved due to a soft"
+      ],
+      [
+        "MS_00612",
+        "Software design",
+        "Dimensional Defects",
+        "Due to two software anomalies that can occur within a spine procedure. Two issues are: 1. Navigation Orientation - when lateral orientation "
+      ],
+      [
+        "MS_00677",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "There are artifacts appearing on the Tracker images during threshold-triggered bolus scans with protocols using a Rotation Time of 0.4 secon"
+      ],
+      [
+        "MS_00690",
+        "Process change control",
+        "Process Defects",
+        "There is a defect in the air-in-line software algorithm."
+      ],
+      [
+        "MS_00691",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Software deficiency causing potential shift in absorbance readings for test results."
+      ],
+      [
+        "MS_00699",
+        "Device Design",
+        "Quality and Compliance Deviations",
+        "It is possible to load different patients in the record and verify (R&V) system and in the multilead control software (MCS)."
+      ],
+      [
+        "MS_00792",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "Synchron LX Systems Operating Software Version 4.5/v4.6 CBD (Chemistry Database) introduced an adjustment to the urine Uric Acid database ca"
+      ],
+      [
+        "MS_00807",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "The display screen may become frozen and unresponsive to user input, triggering an alarm that is evidenced by a buzzer sound and flashing re"
+      ],
+      [
+        "MS_00843",
+        "Other",
+        "Quality and Compliance Deviations",
+        "FDA determined that a 510(k) is needed for the Vault Mapping software (also known as Lens Fitting)."
+      ],
+      [
+        "MS_00846",
+        "Component design/selection",
+        "Quality and Compliance Deviations",
+        "Under certain wireless network conditions a communication error can occur, which freezes the PC Unit screen, which may result in a delay of "
+      ],
+      [
+        "MS_00952",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "The AortaScan AMI 9700 devices may experience the loss of a factory installed software configuration file which results in a loss of the aor"
+      ],
+      [
+        "MS_01088",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "GE Healthcare has recently become aware of an error in the generator software on the Revolution XR/d configured with HP 8200 PC consoles tha"
+      ],
+      [
+        "MS_01100",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "Two malfunctions posing potential risk to patients were identified with Siemens Ysio Max, AXIOM Luminos dRF Max, Uroskop Omnia Max, and Lumi"
+      ],
+      [
+        "MS_01138",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "Siemens determined that if an autosampler rack jam error occurs during operation of an ADVIA 2120/2120i connected to an ADVIA Autoslide, it "
+      ],
+      [
+        "MS_01167",
+        "Software change control",
+        "Dimensional Defects",
+        "Beckman Coulter has confirmed that the Shuttle to Barcode Reader and Cap Piercer alignment procedure cannot be performed on certain DxC conf"
+      ],
+      [
+        "MS_01269",
+        "Other",
+        "Dimensional Defects; Machine and Equipment Failures",
+        "Several complaints of pumps exhibiting A47 alarms were received. Investigation revealed the alarms occurred when the pump attempted to displ"
+      ],
+      [
+        "MS_01289",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "The BladderScan BVM 9500 devices may experience the loss of a factory installed software configuration file which results in a loss of the a"
+      ],
+      [
+        "MS_01353",
+        "Software change control",
+        "Quality and Compliance Deviations",
+        "Sample preparation system with software may cause: 1) Multidispense feature enabled with 2-tube assay: Specimen volume dispensed into tube1 "
+      ],
+      [
+        "MS_01355",
+        "Other",
+        "Quality and Compliance Deviations",
+        "Software defect. Clinical Laboratory results failing quality assurance were filed directly to a patient's chart without review."
+      ],
+      [
+        "MS_01401",
+        "Software design",
+        "Dimensional Defects",
+        "Brainlab Ultrasound Navigation Software does not support the modification of the probe's image width."
+      ],
+      [
+        "MS_01487",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "GE Healthcare has recently become aware of a potential risk of observing a blank image after exposure on Revolution XR/d systems equipped wi"
+      ],
+      [
+        "MS_01501",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "Reports have been received of an anomaly that can result in a treatment without intended gating (respiratory tracking/monitoring). This issu"
+      ],
+      [
+        "MS_01506",
+        "Software change control",
+        "Dimensional Defects",
+        "Philips Healthcare has decided to recall the Computed Tomography X-Ray System MX 8000 IDT due to the fact that the software upgrade for the "
+      ],
+      [
+        "MS_01548",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "Audible signal is not available at all times when using the HLC fluoroscopy mode. Special means of activation are not designed in for select"
+      ],
+      [
+        "MS_01648",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "Hospira has received reports of continuous recycling and/or rebooting of Plum A+ infusion pumps when the backlight intensity and/or display "
+      ],
+      [
+        "MS_01649",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "During an examination images were displayed on the live monitor,but the images were not displayed on the system monitor nor were they saved "
+      ],
+      [
+        "MS_01899",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "GE Healthcare has recently become aware of a potential safety issue involving the Avance, Avance CS2, and Aisys anesthesia devices. While op"
+      ],
+      [
+        "MS_01912",
+        "Radiation Control for Health and Safety Act",
+        "Quality and Compliance Deviations",
+        "A software defect - may result in a false indication and warning on the OEC 9900 Workstation and C-arm display that the X-Ray tube Anode is "
+      ],
+      [
+        "MS_01991",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "The BladderScan BVI 9600 with AortaScan devices may experience the loss of a factory installed software configuration file which results in "
+      ],
+      [
+        "MS_01995",
+        "Software design",
+        "Quality and Compliance Deviations",
+        "An issue associated with the \"Timed Scan\" application was found. The system does not wait for the programmed time interval and starts the x-"
+      ]
+    ]
+  }
+}

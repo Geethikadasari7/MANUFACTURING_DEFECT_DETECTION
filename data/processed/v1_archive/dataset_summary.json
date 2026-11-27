@@ -1,0 +1,122 @@
+{
+  "full_audit": {
+    "total_samples": 2017,
+    "defect_present_counts": {
+      "Yes": 1419,
+      "No": 527,
+      "Unknown": 71
+    },
+    "severity_counts": {
+      "High": 912,
+      "Unknown": 598,
+      "Medium": 337,
+      "Low": 170
+    },
+    "category_counts": {
+      "Surface Defects": 572,
+      "Dimensional Defects": 127,
+      "Material Defects": 94,
+      "Machine and Equipment Failures": 524,
+      "Process Defects": 121,
+      "Quality and Compliance Deviations": 203
+    },
+    "multi_label_count": 195,
+    "source_counts": {
+      "MaintIE_Silver (MIT)": 760,
+      "Cleaned_MaintNet (Akhbardeh et al., 2020)": 656,
+      "OpenFDA_Device_Recalls (Public Domain)": 326,
+      "MaintIE_Gold (MIT)": 193,
+      "Curated_Domain_Calibration": 82
+    }
+  },
+  "train_audit": {
+    "total_samples": 1406,
+    "defect_present_counts": {
+      "Yes": 988,
+      "No": 369,
+      "Unknown": 49
+    },
+    "severity_counts": {
+      "High": 623,
+      "Unknown": 418,
+      "Medium": 243,
+      "Low": 122
+    },
+    "category_counts": {
+      "Surface Defects": 400,
+      "Dimensional Defects": 89,
+      "Material Defects": 66,
+      "Machine and Equipment Failures": 367,
+      "Process Defects": 85,
+      "Quality and Compliance Deviations": 142
+    },
+    "multi_label_count": 142,
+    "source_counts": {
+      "MaintIE_Silver (MIT)": 519,
+      "Cleaned_MaintNet (Akhbardeh et al., 2020)": 463,
+      "OpenFDA_Device_Recalls (Public Domain)": 224,
+      "MaintIE_Gold (MIT)": 139,
+      "Curated_Domain_Calibration": 61
+    }
+  },
+  "val_audit": {
+    "total_samples": 302,
+    "defect_present_counts": {
+      "Yes": 212,
+      "No": 79,
+      "Unknown": 11
+    },
+    "severity_counts": {
+      "High": 135,
+      "Unknown": 90,
+      "Medium": 51,
+      "Low": 26
+    },
+    "category_counts": {
+      "Surface Defects": 86,
+      "Dimensional Defects": 19,
+      "Material Defects": 14,
+      "Machine and Equipment Failures": 79,
+      "Process Defects": 18,
+      "Quality and Compliance Deviations": 31
+    },
+    "multi_label_count": 30,
+    "source_counts": {
+      "MaintIE_Silver (MIT)": 112,
+      "Cleaned_MaintNet (Akhbardeh et al., 2020)": 94,
+      "OpenFDA_Device_Recalls (Public Domain)": 53,
+      "MaintIE_Gold (MIT)": 32,
+      "Curated_Domain_Calibration": 11
+    }
+  },
+  "test_audit": {
+    "total_samples": 309,
+    "defect_present_counts": {
+      "Yes": 219,
+      "No": 79,
+      "Unknown": 11
+    },
+    "severity_counts": {
+      "High": 154,
+      "Unknown": 90,
+      "Medium": 43,
+      "Low": 22
+    },
+    "category_counts": {
+      "Surface Defects": 86,
+      "Dimensional Defects": 19,
+      "Material Defects": 14,
+      "Machine and Equipment Failures": 78,
+      "Process Defects": 18,
+      "Quality and Compliance Deviations": 30
+    },
+    "multi_label_count": 23,
+    "source_counts": {
+      "MaintIE_Silver (MIT)": 129,
+      "Cleaned_MaintNet (Akhbardeh et al., 2020)": 99,
+      "OpenFDA_Device_Recalls (Public Domain)": 49,
+      "MaintIE_Gold (MIT)": 22,
+      "Curated_Domain_Calibration": 10
+    }
+  }
+}
