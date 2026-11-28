@@ -314,12 +314,10 @@ Alternatively, the DistilBERT model can be trained using Google Colab GPU throug
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-**Developed independently by me as a capstone and placement project.**
+**Geethika Dasari**
 
-**GitHub:** [Geethikadasari7](https://github.com/Geethikadasari7)
+Independently developed as a capstone and placement project.
 
-**Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
-
-**Repository:** [Geethikadasari7/MANUFACTURING_DEFECT_DETECTION](https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION)
+[GitHub Profile](https://github.com/Geethikadasari7)
