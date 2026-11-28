@@ -1,6 +1,17 @@
 
 # MANUFACTURING_DEFECT_DETECTION
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/DistilBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
+
 **Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
 
 An individual capstone and placement project independently developed and maintained by me to detect and classify manufacturing defects from unstructured text reports and documents using Natural Language Processing (NLP) and Deep Learning.
@@ -285,7 +296,6 @@ Alternatively, the DistilBERT model can be trained using Google Colab GPU throug
 
 ---
 
-
 ## Known Limitations
 
 - Classification labels are derived from existing tags and rule-based heuristics rather than manual factory QA validation.
@@ -313,5 +323,3 @@ Alternatively, the DistilBERT model can be trained using Google Colab GPU throug
 **Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
 
 **Repository:** [Geethikadasari7/MANUFACTURING_DEFECT_DETECTION](https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION)
-
-**Technologies:** Python | NLP | Deep Learning | PyTorch | DistilBERT | Scikit-learn | Streamlit
