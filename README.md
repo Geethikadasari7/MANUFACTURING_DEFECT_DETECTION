@@ -314,7 +314,7 @@ Alternatively, the DistilBERT model can be trained using Google Colab GPU throug
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Geethika Dasari**
 
