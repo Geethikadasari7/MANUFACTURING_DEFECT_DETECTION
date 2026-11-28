@@ -16,10 +16,6 @@
 
 An individual capstone and placement project independently developed and maintained by me to detect and classify manufacturing defects from unstructured text reports and documents using Natural Language Processing (NLP) and Deep Learning.
 
-- **Project / Repository:** `MANUFACTURING_DEFECT_DETECTION`
-- **Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
-- **Development Type:** Individually developed and maintained (Team Size: 1)
-
 ---
 
 ## Why I Built This
