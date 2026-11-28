@@ -285,12 +285,11 @@ Alternatively, the DistilBERT model can be trained using Google Colab GPU throug
 
 ---
 
+
 ## Known Limitations
 
-- Labels on MaintIE Silver, MaintNet, and severity tiers were derived from existing tags and rule-based heuristics rather than manual factory QA sign-offs.
-- External recall phrasing, especially consumer product recalls from CPSC, still reduces recall for Machine and Equipment Failures and Dimensional Defects.
-- Scanned image-only PDFs require Tesseract OCR to be installed and configured in the system PATH.
-- Digital PDFs, DOCX, TXT, and CSV files work without additional OCR configuration.
+- Classification labels are derived from existing tags and rule-based heuristics rather than manual factory QA validation.
+- Scanned image-based PDFs require Tesseract OCR to be installed and configured.
 - The system supports document-based defect classification and does not replace physical quality inspections.
 
 ---
