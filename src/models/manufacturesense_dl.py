@@ -12,6 +12,7 @@ from typing import Dict, List, Optional, Tuple
 import torch
 import torch.nn as nn
 from transformers import AutoConfig, AutoModel, AutoTokenizer
+from transformers.utils import logging as hf_logging
 
 from src.config import DEFAULT_BACKBONE, DEFECT_CATEGORIES, MAX_SEQ_LENGTH, SEVERITY_LABELS
 
@@ -35,7 +36,13 @@ class ManufactureSenseDL(nn.Module):
 
         if pretrained:
             self.encoder_config = AutoConfig.from_pretrained(backbone_name)
-            self.encoder = AutoModel.from_pretrained(backbone_name, config=self.encoder_config)
+            # Suppress expected UNEXPECTED-key report for unused MLM pretraining head (vocab_*)
+            prev_verbosity = hf_logging.get_verbosity()
+            hf_logging.set_verbosity_error()
+            try:
+                self.encoder = AutoModel.from_pretrained(backbone_name, config=self.encoder_config)
+            finally:
+                hf_logging.set_verbosity(prev_verbosity)
         else:
             self.encoder_config = AutoConfig.from_pretrained(backbone_name)
             self.encoder = AutoModel.from_config(self.encoder_config)
