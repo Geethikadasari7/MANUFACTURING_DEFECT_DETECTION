@@ -106,7 +106,8 @@ def _extract_maintie_records() -> List[Dict[str, object]]:
     for fpath, src_label, is_silver in files:
         if not fpath.exists():
             continue
-        data = json.load(open(fpath, encoding="utf-8"))
+        with open(fpath, encoding="utf-8") as f:
+            data = json.load(f)
         for idx, item in enumerate(data):
             raw_text = str(item.get("text", "")).strip()
             cleaned = clean_raw_text(raw_text)
@@ -264,7 +265,8 @@ def _extract_openfda_records() -> List[Dict[str, object]]:
     raw_items: List[dict] = []
     for fpath in files:
         try:
-            data = json.load(open(fpath, encoding="utf-8"))
+            with open(fpath, encoding="utf-8") as f:
+                data = json.load(f)
         except Exception:
             continue
         if isinstance(data, list):
@@ -363,7 +365,8 @@ def _extract_curated_records() -> List[Dict[str, object]]:
     curated_path = ANNOTATIONS_DIR / "curated_manufacturing_reports.json"
     if not curated_path.exists():
         return []
-    items = json.load(open(curated_path, encoding="utf-8"))
+    with open(curated_path, encoding="utf-8") as f:
+        items = json.load(f)
     records: List[Dict[str, object]] = []
     for idx, item in enumerate(items):
         cats = item.get("defect_labels", [])
@@ -386,7 +389,6 @@ def _extract_curated_records() -> List[Dict[str, object]]:
 
 def _balance_corpus(df: pd.DataFrame, seed: int = RANDOM_SEED) -> pd.DataFrame:
     """Keep all rarer-category, multi-label, curated, and Unknown samples while capping dominant classes."""
-    curated = df[df["annotation_source"] == "Curated_Domain_Calibration"]
     rare_cats = [
         "Dimensional Defects",
         "Material Defects",

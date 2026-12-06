@@ -101,7 +101,7 @@ flowchart TB
 
 | Category | Technologies |
 |---|---|
-| Programming Language | Python 3.11 |
+| Programming Language | Python 3.11+ |
 | Deep Learning | PyTorch |
 | NLP and Transformers | Hugging Face Transformers, DistilBERT |
 | Machine Learning | Scikit-learn |
@@ -224,12 +224,24 @@ cd MANUFACTURING_DEFECT_DETECTION
 
 ### 2. Create a Virtual Environment
 
+> **Requirement:** Python **3.11 or newer** (`requires-python = ">=3.11"` in `pyproject.toml`).  
+> On Windows, if your default `python` command points to Python 3.10 or older, explicitly invoke Python 3.11+ (e.g. `py -3.13` or the full path to Python 3.11+/3.13). Running `python -m venv .venv` with Python 3.10 over a Python 3.11/3.13 `.venv` causes C-extension import errors (`numpy._core._multiarray_umath` and `pymupdf` `_mupdf`).
+
 ```bash
-python -m venv .venv
+# Create .venv with Python 3.11+ (Windows py launcher / macOS / Linux)
+py -3.13 -m venv .venv          # Windows (or py -3.11 -m venv .venv, or full python.exe path)
+# python3.11 -m venv .venv      # macOS / Linux
 
-# Windows
-.venv\Scripts\activate
+# Activate the environment:
+# Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+# Windows (Command Prompt):
+# .venv\Scripts\activate.bat
+# macOS / Linux:
+# source .venv/bin/activate
 
+# Verify Python is >= 3.11 before installing packages
+python --version
 pip install -r requirements.txt
 ```
 
@@ -240,6 +252,8 @@ python scripts/prepare_dataset.py
 ```
 
 ### 4. Train the Models
+
+> **Note:** `scripts/run_multiseed_proposed.py` trains DistilBERT across 3 seeds (`42`, `123`, `456`) and downloads `distilbert-base-uncased` from Hugging Face on the first run. For a faster single-seed run on CPU, use `python scripts/train_proposed_model.py`.
 
 ```bash
 python scripts/train_baselines.py

@@ -19,18 +19,16 @@ def render_highlighted_text(text: str, evidence: List[Dict[str, str]]) -> None:
         )
         return
 
-    highlighted = escaped
     spans = sorted({ev["span"] for ev in evidence if ev.get("span")}, key=len, reverse=True)
-    for sp in spans:
-        esc_sp = html.escape(sp)
-        if len(esc_sp) < 3:
-            continue
-        pattern = re.compile(re.escape(esc_sp), flags=re.IGNORECASE)
+    esc_spans = [html.escape(sp) for sp in spans if len(html.escape(sp)) >= 3]
+    if esc_spans:
+        pattern = re.compile("|".join(re.escape(s) for s in esc_spans), flags=re.IGNORECASE)
         highlighted = pattern.sub(
             lambda m: f"<mark style='background:#fef08a;color:#7f1d1d;padding:1px 4px;border-radius:4px;font-weight:600'>{m.group(0)}</mark>",
-            highlighted,
-            count=2,
+            escaped,
         )
+    else:
+        highlighted = escaped
 
     st.markdown(
         f"<div style='padding:12px;border-radius:8px;background:#f8fafc;border:1px solid #cbd5e1;color:#0f172a;line-height:1.6'>{highlighted}</div>",

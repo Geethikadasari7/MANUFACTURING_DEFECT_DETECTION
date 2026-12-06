@@ -28,9 +28,10 @@ def render_model_information() -> None:
     c1, c2 = st.columns(2)
     with c1:
         st.subheader("Proposed Architecture: MANUFACTURING_DEFECT_DETECTION")
+        seq_len = model_cfg.get("max_seq_length", 128) if model_cfg else 128
         st.markdown(
-            """
-            1. **Tokenizer**: DistilBERT WordPiece tokenizer (`max_seq_length = 128`).
+            f"""
+            1. **Tokenizer**: DistilBERT WordPiece tokenizer (`max_seq_length = {seq_len}`).
             2. **Backbone Encoder**: Pretrained `distilbert-base-uncased` (6 transformer layers, 768 hidden dim).
             3. **Contextual Fusion Layer**: Concatenates `[CLS]` token representation and attention-masked mean pooling (`1536 -> 768`, GELU + Dropout `0.25`).
             4. **Multi-Label Defect Head**: Linear projection (`768 -> 6`) trained with class-weighted `BCEWithLogitsLoss`.
