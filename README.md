@@ -230,38 +230,37 @@ The trained model weights (`*.pt`, `*.joblib`) are excluded from Git using `.git
 
 After cloning the repository, follow these steps to set up the environment, prepare the datasets, train the models, and launch the application.
 
-### 1. Clone the Repository
+### 1. Clone the Repository (and Enter the Project Root)
 
 ```bash
 git clone https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION.git
-
 cd MANUFACTURING_DEFECT_DETECTION
 ```
+
+> **Important:** Make sure your terminal is inside the folder containing `requirements.txt` and `run.py` before running the next steps (if you cloned inside an empty folder already named `MANUFACTURING_DEFECT_DETECTION`, open/cd into the inner `MANUFACTURING_DEFECT_DETECTION` folder). If you already cloned earlier, run `git pull origin main` to fetch the latest updates.
 
 ### 2. Create a Virtual Environment
 
 > **Requirement:** Python **3.11 or newer** (`requires-python = ">=3.11"` in `pyproject.toml`).  
 > On Windows, if your default `python` command points to Python 3.10 or older, explicitly invoke Python 3.11+ (e.g. `py -3.13` or the full path to Python 3.11+/3.13). Running `python -m venv .venv` with Python 3.10 over a Python 3.11/3.13 `.venv` causes C-extension import errors (`numpy._core._multiarray_umath` and `pymupdf` `_mupdf`).
 
-```bash
+```powershell
 # Create .venv with Python 3.11+ (Windows py launcher / macOS / Linux)
 py -3.13 -m venv .venv          # Windows (or py -3.11 -m venv .venv, or full python.exe path)
 # python3.11 -m venv .venv      # macOS / Linux
 
-# Activate the environment:
-# Windows (PowerShell):
+# Activate the environment (Windows PowerShell):
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .venv\Scripts\Activate.ps1
-# Windows (Command Prompt):
-# .venv\Scripts\activate.bat
-# macOS / Linux:
-# source .venv/bin/activate
+# Windows (Command Prompt): .venv\Scripts\activate.bat
+# macOS / Linux:            source .venv/bin/activate
 
-# Verify Python is >= 3.11 before installing packages
+# Verify Python is >= 3.11, then install dependencies
 python --version
 pip install -r requirements.txt
 ```
 
-### 3. Download Pre-Trained Models (Recommended)
+### 3. Download Pre-Trained Models (Required for All 27 Tests & Predictions)
 
 Because the DistilBERT weights (`257 MB`) exceed GitHub's 100 MB commit limit, trained model weights are hosted in the [`v1.0.0` GitHub Release](https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/releases/tag/v1.0.0). Download them in one command (`python run.py` also downloads them automatically if missing):
 
@@ -269,12 +268,14 @@ Because the DistilBERT weights (`257 MB`) exceed GitHub's 100 MB commit limit, t
 python scripts/download_models.py
 ```
 
-### 4. Run Tests & Launch the Application
+### 4. Run All Tests (27/27) & Launch the Application
 
 ```bash
 pytest -v
 python run.py
 ```
+
+> With the models downloaded in Step 3, `pytest -v` runs and passes **all 27/27 test cases (0 skipped)**, and `python run.py` launches the Streamlit web app (`http://localhost:8501`). *(Without Step 3, 14 non-model tests pass and 12 model tests are skipped until `python run.py` or `download_models.py` fetches the weights.)*
 
 ### 5. Optional: Launch the REST API
 
