@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <a href="https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/actions/workflows/ci.yml"><img src="https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/actions/workflows/ci.yml/badge.svg" /></a>
+  <a href="https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI" /></a>
 </p>
 
 **Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
