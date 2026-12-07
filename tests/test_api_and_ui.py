@@ -103,3 +103,27 @@ ih.render_inspection_history()
     at.text_input("history_search").set_value("Roller-01").run()
     assert not at.exception
     assert len(at.dataframe[0].value) == 1
+
+
+def test_model_downloader_extracts_and_skips(tmp_path: Path) -> None:
+    import zipfile
+    from src.models.downloader import ensure_models_downloaded, models_ready, required_artifact_paths
+
+    models_dir = tmp_path / "models"
+    assert not models_ready(models_dir)
+
+    archive_path = tmp_path / "test_models.zip"
+    with zipfile.ZipFile(archive_path, "w") as zf:
+        for req_path in required_artifact_paths(models_dir):
+            zf.writestr(req_path.relative_to(models_dir).as_posix(), b"stub-weights")
+
+    downloaded = ensure_models_downloaded(
+        models_dir=models_dir,
+        release_url=archive_path.as_uri(),
+    )
+    assert downloaded is True
+    assert models_ready(models_dir)
+
+    # Calling again when already present should skip download
+    assert ensure_models_downloaded(models_dir=models_dir, release_url="https://invalid.example/unused.zip") is False
+

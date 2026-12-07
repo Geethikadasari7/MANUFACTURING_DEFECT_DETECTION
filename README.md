@@ -258,47 +258,22 @@ python --version
 pip install -r requirements.txt
 ```
 
-### 3. Prepare the Dataset
+### 3. Download Pre-Trained Models (Recommended)
+
+Because the DistilBERT weights (`257 MB`) exceed GitHub's 100 MB commit limit, trained model weights are hosted in the [`v1.0.0` GitHub Release](https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/releases/tag/v1.0.0). Download them in one command (`python run.py` also downloads them automatically if missing):
 
 ```bash
-python scripts/prepare_dataset.py
+python scripts/download_models.py
 ```
 
-### 4. Train the Models
-
-> **Note:** `scripts/run_multiseed_proposed.py` trains DistilBERT across 3 seeds (`42`, `123`, `456`) and downloads `distilbert-base-uncased` from Hugging Face on the first run. For a faster single-seed run on CPU, use `python scripts/train_proposed_model.py`.
-
-```bash
-python scripts/train_baselines.py
-
-python scripts/train_bilstm.py
-
-python scripts/run_multiseed_proposed.py
-```
-
-### 5. Evaluate the Models
-
-```bash
-python scripts/evaluate_models.py
-
-python scripts/evaluate_external.py --tag v2
-
-python scripts/generate_comparison.py
-```
-
-### 6. Run Tests
+### 4. Run Tests & Launch the Application
 
 ```bash
 pytest -v
-```
-
-### 7. Launch the Application
-
-```bash
 python run.py
 ```
 
-### 8. Optional: Launch the REST API
+### 5. Optional: Launch the REST API
 
 ```bash
 python api/server.py
@@ -306,9 +281,19 @@ python api/server.py
 
 Exposes `GET /health` and `POST /predict` on `http://127.0.0.1:8000` for real-time integration with external plant/QA systems.
 
-Alternatively, the DistilBERT model can be trained using Google Colab GPU through the notebook:
+### 6. Optional: Rebuild Dataset, Train & Evaluate from Scratch
 
-`notebooks/ManufactureSense_Colab_Training.ipynb`
+Only needed if you want to regenerate datasets and retrain all 4 models locally (or via `notebooks/ManufactureSense_Colab_Training.ipynb` on Google Colab GPU):
+
+```bash
+python scripts/prepare_dataset.py
+python scripts/train_baselines.py
+python scripts/train_bilstm.py
+python scripts/run_multiseed_proposed.py   # or python scripts/train_proposed_model.py for 1 seed
+python scripts/evaluate_models.py
+python scripts/evaluate_external.py --tag v2
+python scripts/generate_comparison.py
+```
 
 ---
 

@@ -25,5 +25,8 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Download pre-trained models from GitHub Release
+        run: python scripts/download_models.py
+
       - name: Run pytest suite
         run: pytest -v

@@ -21,13 +21,21 @@ def load_predictor_safely(
         st.error(
             (
                 f"Trained checkpoint files for `{model_key}` were not found on disk. "
-                "If you just cloned this repository, train the models first with "
-                "`python scripts/train_baselines.py`, `python scripts/train_bilstm.py`, "
-                "and `python scripts/train_proposed_model.py` (or download trained weights into `models/`)."
+                "Click below to download the pre-trained models from GitHub Release `v1.0.0`, "
+                "or run `python scripts/download_models.py`."
             ),
             title="Model checkpoint unavailable",
             icon=":material/error:",
         )
+        if st.button("Download Pre-Trained Models (v1.0.0)", key=f"dl_models_{model_key}"):
+            from src.models.downloader import ensure_models_downloaded
+
+            with st.spinner("Downloading pre-trained models from GitHub Release (~241 MB)..."):
+                try:
+                    ensure_models_downloaded()
+                    st.rerun()
+                except Exception as dl_exc:
+                    st.error(f"Model download failed: {dl_exc}", title="Download failed", icon=":material/error:")
         return None
     except Exception as exc:
         st.error(
