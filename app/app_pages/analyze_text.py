@@ -5,6 +5,7 @@ from __future__ import annotations
 import streamlit as st
 
 from app.components.prediction_card import render_prediction_summary
+from app.components.predictor_loader import load_predictor_safely
 from src.inference.predictor import ManufactureSensePredictor
 from src.reporting.history import append_history_entry
 from src.reporting.report_builder import result_to_json_bytes, result_to_markdown
@@ -53,21 +54,32 @@ def render_analyze_text(get_predictor_fn) -> None:
     machine = m3.text_input("Machine / Equipment", placeholder="e.g., CNC Mill-02")
 
     if st.button("Analyze Report", type="primary", width="content"):
-        if not report_text.strip():
+        cleaned_input = report_text.strip()
+        if not cleaned_input:
             st.warning("Please enter manufacturing text to analyze.")
             return
 
-        predictor: ManufactureSensePredictor = get_predictor_fn(model_choice[0])
-        result = predictor.analyze_document(report_text)
+        predictor = load_predictor_safely(get_predictor_fn, model_choice[0])
+        if predictor is None:
+            return
 
-        append_history_entry(
-            result=result,
-            source_kind="Direct Text",
-            source_ref=report_text.strip()[:120],
-            product_name=product_name,
-            manufacturing_stage=stage,
-            machine=machine,
-        )
+        try:
+            result = predictor.analyze_document(cleaned_input)
+        except Exception as exc:
+            st.error(f"Analysis failed unexpectedly: {exc}", title="Inference error", icon=":material/error:")
+            return
+
+        try:
+            append_history_entry(
+                result=result,
+                source_kind="Direct Text",
+                source_ref=cleaned_input[:120],
+                product_name=product_name,
+                manufacturing_stage=stage,
+                machine=machine,
+            )
+        except Exception as exc:
+            st.warning(f"Prediction completed, but saving to inspection history failed: {exc}")
 
         st.divider()
         render_prediction_summary(result, report_text, predictor.thresholds)

@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <a href="https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/actions/workflows/ci.yml"><img src="https://github.com/Geethikadasari7/MANUFACTURING_DEFECT_DETECTION/actions/workflows/ci.yml/badge.svg" /></a>
 </p>
 
 **Problem Statement:** Deep Learning-Based Defect Detection in Manufacturing
@@ -285,6 +286,14 @@ pytest -v
 python run.py
 ```
 
+### 8. Optional: Launch the REST API
+
+```bash
+python api/server.py
+```
+
+Exposes `GET /health` and `POST /predict` on `http://127.0.0.1:8000` for real-time integration with external plant/QA systems.
+
 Alternatively, the DistilBERT model can be trained using Google Colab GPU through the notebook:
 
 `notebooks/ManufactureSense_Colab_Training.ipynb`
@@ -297,11 +306,13 @@ Alternatively, the DistilBERT model can be trained using Google Colab GPU throug
 - DistilBERT-based deep learning model.
 - Traditional ML and BiLSTM baseline comparisons.
 - Detection of negation and historical defect references.
-- Support for PDF, DOCX, TXT, and CSV documents.
+- Single and batch upload support for PDF, DOCX, TXT, and CSV documents.
 - Optional OCR support for scanned PDFs.
 - Evidence highlighting for document review.
 - Local execution without paid LLM API keys.
-- Interactive Streamlit dashboard.
+- Interactive Streamlit dashboard with searchable inspection history.
+- Lightweight REST API (`GET /health`, `POST /predict`) for real-time inference.
+- Automated `pytest` suite and GitHub Actions CI workflow.
 - Model evaluation using internal and external datasets.
 
 ---
