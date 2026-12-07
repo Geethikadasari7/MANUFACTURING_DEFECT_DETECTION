@@ -209,6 +209,28 @@ MANUFACTURING_DEFECT_DETECTION achieved the highest external Macro F1 and Micro 
 
 ---
 
+## Application Screenshots
+
+### 1. Quality Inspection Dashboard
+![Dashboard](docs/screenshots/01_dashboard.jpg)
+
+### 2. Analyze Manufacturing Text
+![Analyze Text](docs/screenshots/02_analyze_text.jpg)
+
+### 3. Upload Manufacturing Documents (Single & Batch)
+![Upload Documents](docs/screenshots/03_upload_documents.png)
+
+### 4. Experimental Model Comparison & Ablation Study
+![Model Comparison UI](docs/screenshots/04_model_comparison.jpg)
+
+### 5. Searchable Inspection History
+![Inspection History](docs/screenshots/05_inspection_history.jpg)
+
+### 6. Model Architecture & Technical Information
+![Model Information](docs/screenshots/06_model_information.jpg)
+
+---
+
 ## How to Run Locally
 
 The trained model weights (`*.pt`, `*.joblib`) are excluded from Git using `.gitignore`.
