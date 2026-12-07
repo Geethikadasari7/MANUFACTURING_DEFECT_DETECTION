@@ -211,23 +211,13 @@ MANUFACTURING_DEFECT_DETECTION achieved the highest external Macro F1 and Micro 
 
 ## Application Screenshots
 
-### 1. Quality Inspection Dashboard
-![Dashboard](docs/screenshots/01_dashboard.jpg)
+| 1. Quality Inspection Dashboard | 2. Analyze Manufacturing Text | 3. Upload Manufacturing Documents (Single & Batch) |
+|---|---|---|
+| ![Dashboard](docs/screenshots/01_dashboard.jpg) | ![Analyze Text](docs/screenshots/02_analyze_text.jpg) | ![Upload Documents](docs/screenshots/03_upload_documents.png) |
 
-### 2. Analyze Manufacturing Text
-![Analyze Text](docs/screenshots/02_analyze_text.jpg)
-
-### 3. Upload Manufacturing Documents (Single & Batch)
-![Upload Documents](docs/screenshots/03_upload_documents.png)
-
-### 4. Experimental Model Comparison & Ablation Study
-![Model Comparison UI](docs/screenshots/04_model_comparison.jpg)
-
-### 5. Searchable Inspection History
-![Inspection History](docs/screenshots/05_inspection_history.jpg)
-
-### 6. Model Architecture & Technical Information
-![Model Information](docs/screenshots/06_model_information.jpg)
+| 4. Experimental Model Comparison & Ablation Study | 5. Searchable Inspection History | 6. Model Architecture & Technical Information |
+|---|---|---|
+| ![Model Comparison UI](docs/screenshots/04_model_comparison.jpg) | ![Inspection History](docs/screenshots/05_inspection_history.jpg) | ![Model Information](docs/screenshots/06_model_information.jpg) |
 
 ---
 
