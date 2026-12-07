@@ -6,12 +6,14 @@ import json
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import TYPE_CHECKING, Dict, List, Optional
 
 import pandas as pd
 
 from src.config import DEFECT_CATEGORIES, HISTORY_CSV_PATH
-from src.inference.predictor import DocumentAnalysisResult
+
+if TYPE_CHECKING:
+    from src.inference.predictor import DocumentAnalysisResult
 
 HISTORY_COLUMNS = [
     "timestamp_utc",

@@ -2,13 +2,15 @@
 
 from __future__ import annotations
 
-from typing import Dict
+from typing import TYPE_CHECKING, Dict
 
 import streamlit as st
 
 from app.components.charts import plot_probability_bars
 from app.components.report_viewer import render_highlighted_text
-from src.inference.predictor import DocumentAnalysisResult
+
+if TYPE_CHECKING:
+    from src.inference.predictor import DocumentAnalysisResult
 
 
 def render_prediction_summary(result: DocumentAnalysisResult, original_text: str, thresholds: Dict[str, float]) -> None:

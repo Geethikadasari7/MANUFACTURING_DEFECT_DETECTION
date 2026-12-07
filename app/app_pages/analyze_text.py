@@ -6,7 +6,6 @@ import streamlit as st
 
 from app.components.prediction_card import render_prediction_summary
 from app.components.predictor_loader import load_predictor_safely
-from src.inference.predictor import ManufactureSensePredictor
 from src.reporting.history import append_history_entry
 from src.reporting.report_builder import result_to_json_bytes, result_to_markdown
 

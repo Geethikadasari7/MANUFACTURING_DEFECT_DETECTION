@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
-from typing import Callable, Optional
+from typing import TYPE_CHECKING, Callable, Optional
 
 import streamlit as st
 
-from src.inference.predictor import ManufactureSensePredictor
+if TYPE_CHECKING:
+    from src.inference.predictor import ManufactureSensePredictor
 
 
 def load_predictor_safely(

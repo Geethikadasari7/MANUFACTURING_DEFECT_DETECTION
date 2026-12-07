@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import json
-from typing import Dict, List
+from typing import TYPE_CHECKING, Dict, List
 
 import pandas as pd
 
-from src.inference.predictor import DocumentAnalysisResult
+if TYPE_CHECKING:
+    from src.inference.predictor import DocumentAnalysisResult
 
 
 def result_to_markdown(result: DocumentAnalysisResult, source_name: str = "Direct Input") -> str:

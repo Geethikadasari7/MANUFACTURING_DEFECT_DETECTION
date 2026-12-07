@@ -7,7 +7,6 @@ import streamlit as st
 
 from app.components.prediction_card import render_prediction_summary
 from app.components.predictor_loader import load_predictor_safely
-from src.document_processing.extractor import extract_document_text
 from src.reporting.history import append_history_entry
 from src.reporting.report_builder import result_to_csv_bytes, result_to_json_bytes, result_to_markdown
 
@@ -86,6 +85,8 @@ def render_upload_document(get_predictor_fn) -> None:
     predictor = load_predictor_safely(get_predictor_fn, model_choice[0])
     if predictor is None:
         return
+
+    from src.document_processing.extractor import extract_document_text
 
     processed = []
     for uploaded in uploaded_files:

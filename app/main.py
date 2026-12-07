@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import streamlit as st
 
@@ -14,41 +15,50 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from app.app_pages.analyze_text import render_analyze_text
-from app.app_pages.dashboard import render_dashboard
-from app.app_pages.inspection_history import render_inspection_history
-from app.app_pages.model_comparison import render_model_comparison
-from app.app_pages.model_information import render_model_information
-from app.app_pages.upload_document import render_upload_document
-from src.inference.predictor import ManufactureSensePredictor
+if TYPE_CHECKING:
+    from src.inference.predictor import ManufactureSensePredictor
 
 
 @st.cache_resource(show_spinner="Loading trained NLP model...")
 def get_predictor(model_key: str) -> ManufactureSensePredictor:
+    from src.inference.predictor import ManufactureSensePredictor
+
     return ManufactureSensePredictor(model_key=model_key)
 
 
 def _page_dashboard() -> None:
+    from app.app_pages.dashboard import render_dashboard
+
     render_dashboard()
 
 
 def _page_analyze_text() -> None:
+    from app.app_pages.analyze_text import render_analyze_text
+
     render_analyze_text(get_predictor)
 
 
 def _page_upload_document() -> None:
+    from app.app_pages.upload_document import render_upload_document
+
     render_upload_document(get_predictor)
 
 
 def _page_model_comparison() -> None:
+    from app.app_pages.model_comparison import render_model_comparison
+
     render_model_comparison()
 
 
 def _page_inspection_history() -> None:
+    from app.app_pages.inspection_history import render_inspection_history
+
     render_inspection_history()
 
 
 def _page_model_information() -> None:
+    from app.app_pages.model_information import render_model_information
+
     render_model_information()
 
 
