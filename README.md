@@ -220,7 +220,7 @@ MANUFACTURING_DEFECT_DETECTION achieved the highest external Macro F1 and Micro 
 | ![Model Comparison UI](docs/screenshots/04_model_comparison.jpg) | ![Inspection History](docs/screenshots/05_inspection_history.jpg) | ![Model Information](docs/screenshots/06_model_information.jpg) |
 
 ### 7. Automated Test Suite (27/27 Passed) & Application Launch
-![Automated Tests and Launch](docs/screenshots/07_tests_and_launch.jpg)
+![Automated Tests and Launch](docs/screenshots/07_tests_and_launch.png)
 
 ---
 
